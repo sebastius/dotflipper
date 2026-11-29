@@ -12,6 +12,8 @@ My Flip Dot controller.
   minus of a wire apart. Designed and on order, not tested yet.
 - **Software** (`software`): firmware for v1 and v3, being developed with the help of AI. Try the v3
   firmware in your browser: https://sebastius.github.io/dotflipper/
+- **Frame** (`frame`): mounting drawings for the panels and a wooden frame for 8 panels (2 × 4), with a 3D model
+  and cutting plan.
 - **Original software** (`software-original`): the hand-written firmware from 2018-2020, heavily outdated.
 
 ## License
