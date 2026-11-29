@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
      xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-     width="1115.0mm" height="1215.0mm" viewBox="0 0 1115.0 1215.0">
+     width="1115.0mm" height="1235.0mm" viewBox="0 0 1115.0 1235.0">
 <sodipodi:namedview id="nv" inkscape:document-units="mm" units="mm" pagecolor="#ffffff"/>
 <defs>
   <marker id="arr" viewBox="-4 -2 8 4" markerWidth="8" markerHeight="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
@@ -21,6 +21,7 @@
     .stile { fill:#a8692e; fill-opacity:0.55; stroke:#5c3510; stroke-width:0.4 }
     .edge { fill:#7a4a1c; fill-opacity:0.6 }
     .noscrew { fill:none; stroke:#333; stroke-width:0.5; stroke-dasharray:1,1 }
+    .csk { fill:#fff; stroke:#333; stroke-width:0.6 }
     .screw { fill:#333; stroke:#fff; stroke-width:0.4 }
     .t { font-family:sans-serif; font-size:6.0px; fill:#1a56b0 }
     .tp { font-family:sans-serif; font-size:24px; font-weight:bold; fill:#bbb }
@@ -162,10 +163,10 @@
 <rect x="1015.6" y="982.06" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="984.56" width="8.9" height="27.94" class="bh"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Frame" id="l_frame">
-<rect x="218.0" y="95.0" width="44.0" height="980.0" class="stile"/>
-<rect x="417.0" y="95.0" width="44.0" height="980.0" class="stile"/>
-<rect x="708.0" y="95.0" width="44.0" height="980.0" class="stile"/>
-<rect x="907.0" y="95.0" width="44.0" height="980.0" class="stile"/>
+<rect x="218.0" y="113.0" width="44.0" height="944.0" class="stile"/>
+<rect x="417.0" y="113.0" width="44.0" height="944.0" class="stile"/>
+<rect x="708.0" y="113.0" width="44.0" height="944.0" class="stile"/>
+<rect x="907.0" y="113.0" width="44.0" height="944.0" class="stile"/>
 <rect x="95.0" y="95.0" width="18.0" height="980.0" class="stile edge"/>
 <rect x="1057.0" y="95.0" width="18.0" height="980.0" class="stile edge"/>
 <rect x="113.0" y="95.0" width="944.0" height="44.0" class="rail"/>
@@ -173,23 +174,25 @@
 <rect x="113.0" y="550.5" width="944.0" height="69.0" class="rail"/>
 <rect x="113.0" y="795.5" width="944.0" height="69.0" class="rail"/>
 <rect x="113.0" y="1031.0" width="944.0" height="44.0" class="rail"/>
+<rect x="113.0" y="95.0" width="944.0" height="18.0" class="stile edge"/>
+<rect x="113.0" y="1057.0" width="944.0" height="18.0" class="stile edge"/>
 <circle cx="118.9" cy="117.75" r="3.5" class="noscrew"/>
-<circle cx="195.15" cy="117.75" r="3.5" class="screw"/>
-<circle cx="286.65" cy="117.75" r="3.5" class="screw"/>
-<circle cx="393.35" cy="117.75" r="3.5" class="screw"/>
-<circle cx="484.85" cy="117.75" r="3.5" class="screw"/>
-<circle cx="561.1" cy="117.75" r="3.5" class="screw"/>
+<circle cx="195.15" cy="117.75" r="3.5" class="csk"/>
+<circle cx="286.65" cy="117.75" r="3.5" class="csk"/>
+<circle cx="393.35" cy="117.75" r="3.5" class="csk"/>
+<circle cx="484.85" cy="117.75" r="3.5" class="csk"/>
+<circle cx="561.1" cy="117.75" r="3.5" class="csk"/>
 <circle cx="118.9" cy="317.25" r="3.5" class="noscrew"/>
 <circle cx="195.15" cy="317.25" r="3.5" class="screw"/>
 <circle cx="286.65" cy="317.25" r="3.5" class="screw"/>
 <circle cx="393.35" cy="317.25" r="3.5" class="screw"/>
 <circle cx="484.85" cy="317.25" r="3.5" class="screw"/>
 <circle cx="561.1" cy="317.25" r="3.5" class="screw"/>
-<circle cx="608.9" cy="117.75" r="3.5" class="screw"/>
-<circle cx="685.15" cy="117.75" r="3.5" class="screw"/>
-<circle cx="776.65" cy="117.75" r="3.5" class="screw"/>
-<circle cx="883.35" cy="117.75" r="3.5" class="screw"/>
-<circle cx="974.85" cy="117.75" r="3.5" class="screw"/>
+<circle cx="608.9" cy="117.75" r="3.5" class="csk"/>
+<circle cx="685.15" cy="117.75" r="3.5" class="csk"/>
+<circle cx="776.65" cy="117.75" r="3.5" class="csk"/>
+<circle cx="883.35" cy="117.75" r="3.5" class="csk"/>
+<circle cx="974.85" cy="117.75" r="3.5" class="csk"/>
 <circle cx="1051.1" cy="117.75" r="3.5" class="noscrew"/>
 <circle cx="608.9" cy="317.25" r="3.5" class="screw"/>
 <circle cx="685.15" cy="317.25" r="3.5" class="screw"/>
@@ -252,22 +255,22 @@
 <circle cx="484.85" cy="852.75" r="3.5" class="screw"/>
 <circle cx="561.1" cy="852.75" r="3.5" class="screw"/>
 <circle cx="118.9" cy="1052.25" r="3.5" class="noscrew"/>
-<circle cx="195.15" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="286.65" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="393.35" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="484.85" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="561.1" cy="1052.25" r="3.5" class="screw"/>
+<circle cx="195.15" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="286.65" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="393.35" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="484.85" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="561.1" cy="1052.25" r="3.5" class="csk"/>
 <circle cx="608.9" cy="852.75" r="3.5" class="screw"/>
 <circle cx="685.15" cy="852.75" r="3.5" class="screw"/>
 <circle cx="776.65" cy="852.75" r="3.5" class="screw"/>
 <circle cx="883.35" cy="852.75" r="3.5" class="screw"/>
 <circle cx="974.85" cy="852.75" r="3.5" class="screw"/>
 <circle cx="1051.1" cy="852.75" r="3.5" class="noscrew"/>
-<circle cx="608.9" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="685.15" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="776.65" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="883.35" cy="1052.25" r="3.5" class="screw"/>
-<circle cx="974.85" cy="1052.25" r="3.5" class="screw"/>
+<circle cx="608.9" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="685.15" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="776.65" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="883.35" cy="1052.25" r="3.5" class="csk"/>
+<circle cx="974.85" cy="1052.25" r="3.5" class="csk"/>
 <circle cx="1051.1" cy="1052.25" r="3.5" class="noscrew"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Maatvoering" id="l_maten">
@@ -325,9 +328,11 @@
 <text x="95.0" y="1145.0" class="t">96 montagegaten in totaal. Detailmaten per paneel: zie panel.svg.</text>
 <text x="95.0" y="1155.0" class="t">ACHTERAANZICHT (kant met bussen en connectoren).</text>
 <text x="95.0" y="1165.0" class="t">Laag 1 (tegen panelen, liggend): 2× 18×44 rand-regels en 3× 18×69 naad-regels, alle 944 lang (980 − 2×18).</text>
-<text x="95.0" y="1175.0" class="t">Laag 2 (achter laag 1, staand): 4× 18×44 staanders, 980 lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.</text>
-<text x="95.0" y="1185.0" class="t">Randlatten links en rechts: 18 breed × 36 diep (2× 18×18 verlijmd), 980 lang, tegen de kopse kanten van de regels; lijm + 2× 4×50 per regel, voorboren.</text>
-<text x="95.0" y="1195.0" class="t">Bouten: per paneel per rij bus 1, 3, 4, 6 — behalve aan de buitenranden: daar bus 2 i.p.v. 1 (links) en 5 i.p.v. 6 (rechts). Open rondje = niet gebruiken.</text>
-<text x="95.0" y="1205.0" class="t">Bevestiging paneel: M4 bout door de regel (voorboren 4,5) in de bus, met sluitring. Lengte = 18 + insteekdiepte bus (meten!).</text>
+<text x="95.0" y="1175.0" class="t">Laag 2 (achter laag 1, staand): 4× 18×44 staanders, 944 lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.</text>
+<text x="95.0" y="1185.0" class="t">Boven- en onderlat: 18×18, 944 lang, in laag 2 op de rand-regel; staanders stoten ertegen. Lijm + 3,5×30 in de regel, 4×50 in elke staander en randlat.</text>
+<text x="95.0" y="1195.0" class="t">Randlatten links en rechts: 18 breed × 36 diep (2× 18×18 verlijmd), 980 lang, tegen de kopse kanten van de regels; lijm + 2× 4×50 per regel, voorboren.</text>
+<text x="95.0" y="1205.0" class="t">Bouten: per paneel per rij bus 1, 3, 4, 6 — behalve aan de buitenranden: daar bus 2 i.p.v. 1 (links) en 5 i.p.v. 6 (rechts). Open rondje = niet gebruiken.</text>
+<text x="95.0" y="1215.0" class="t">Bovenste en onderste busrij (wit rondje): VERZONKEN M4-bout zonder sluitring, kop verzonken in de regel; de boven-/onderlat zit 4,75 mm van het boutmidden.</text>
+<text x="95.0" y="1225.0" class="t">Bevestiging paneel: M4 bout door de regel (voorboren 4,5) in de bus, met sluitring. Lengte = 18 + insteekdiepte bus (meten!).</text>
 </g>
 </svg>

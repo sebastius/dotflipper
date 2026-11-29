@@ -20,16 +20,18 @@ Planed spruce (vuren geschaafd), standard DIY-store sizes, in two layers:
 
 - **Layer 1, against the panels:** 5 horizontal rails, 944 long. 18×44 at the top and bottom edge, 18×69 over each
   horizontal seam, so one rail catches the bush rows of both panels (45.5 mm apart).
-- **Layer 2, behind it:** 4 vertical stiles 18×44, 980 long, at 145 and 344 mm from the left of each panel column.
+- **Layer 2, behind it:** 4 vertical stiles 18×44, 944 long, at 145 and 344 mm from the left of each panel column.
   They run between the bushes and stay about 50 mm clear of every connector.
 - **Edge strips:** 18 × 36 (two 18×18 glued together), 980 long, against the end grain of the rails on the left
-  and right.
+  and right, plus an 18×18 strip (944) at the top and bottom of layer 2, so the back has a closed rim all around.
 
 Panels are bolted to the rails with M4 bolts: bushes 1, 3, 4 and 6 per row, except at the outer edges, where bush 2
 (left) and 5 (right) are used instead, because bushes 1 and 6 sit too close to the shortened rail ends.
+The top and bottom bush rows get countersunk bolts without washers, because the top/bottom strip sits 4.75 mm from
+the bolt centre.
 
-Shopping list: 3× 18×44, 2× 18×69 and 2× 18×18, all 210 cm; 64 × M4×25 bolts with large washers (DIN 9021),
-48 × 3.5×30 and 20 × 4×50 wood screws, wood glue. Details in [frame.html](frame.html).
+Shopping list: 3× 18×44, 2× 18×69 and 3× 18×18, all 210 cm; 48 × M4×25 socket head bolts with large washers
+(DIN 9021) and 16 × M4×25 countersunk bolts; 60 × 3.5×30 and 32 × 4×50 wood screws; wood glue. Details in [frame.html](frame.html).
 
 ## Open points
 

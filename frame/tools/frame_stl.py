@@ -13,7 +13,9 @@ boxes = []  # (x, y_top, z, w, h, d) in drawing coordinates (y measured from the
 for y, w in RAILS:
     boxes.append((EDGE, y, 0, TW - 2 * EDGE, w, T))
 for x in STILES:
-    boxes.append((x - SW / 2, 0, T, SW, TH, T))
+    boxes.append((x - SW / 2, T, T, SW, TH - 2 * T, T))
+boxes.append((EDGE, 0, T, TW - 2 * EDGE, T, T))            # bovenlat 18x18
+boxes.append((EDGE, TH - T, T, TW - 2 * EDGE, T, T))       # onderlat 18x18
 boxes.append((0, 0, 0, EDGE, TH, 2 * T))
 boxes.append((TW - EDGE, 0, 0, EDGE, TH, 2 * T))
 

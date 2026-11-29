@@ -22,7 +22,7 @@ headers = [((W - L17) / 2, (H - BH_W) / 2, L17, BH_W),
 
 TW, TH = COLS * W, ROWS * H
 OX, OY = 95.0, 95.0
-PW, PH = OX + TW + 40, OY + TH + 140
+PW, PH = OX + TW + 40, OY + TH + 160
 FS = 6.0
 
 def n(v):
@@ -89,9 +89,10 @@ if FRAME:
     T_ED, T_SEAM, ST_W = 44.0, 69.0, 44.0
     rails = [(0, T_ED)] + [(r * H - T_SEAM / 2, T_SEAM) for r in range(1, ROWS)] + [(TH - T_ED, T_ED)]
     stiles = [c * W + x for c in range(COLS) for x in (145.0, 344.0)]
+    TB = 18.0                # boven- en onderlat 18x18 in laag 2
     # laag 2: staanders (achter de regels)
     for sx in stiles:
-        frame.append(f'<rect x="{OX+sx-ST_W/2}" y="{OY}" width="{ST_W}" height="{TH}" class="stile"/>')
+        frame.append(f'<rect x="{OX+sx-ST_W/2}" y="{OY+TB}" width="{ST_W}" height="{TH-2*TB}" class="stile"/>')
     # randlatten: 36 diep x 18 breed (2x 18x18 verlijmd), tegen de kopse kanten van de regels
     EDGE_W = 18.0
     for ex in (0.0, TW - EDGE_W):
@@ -99,13 +100,18 @@ if FRAME:
     # laag 1: regels tegen de panelen
     for (ry, rw) in rails:
         frame.append(f'<rect x="{OX+EDGE_W}" y="{OY+ry}" width="{TW-2*EDGE_W}" height="{rw}" class="rail"/>')
+    # boven- en onderlat: 18x18, laag 2, tussen de randlatten
+    for ty in (0.0, TH - TB):
+        frame.append(f'<rect x="{OX+EDGE_W}" y="{OY+ty}" width="{TW-2*EDGE_W}" height="{TB}" class="stile edge"/>')
     # schroeven
     for r in range(ROWS):
         for c in range(COLS):
             for y in ys:
                 for i, x in enumerate(xs):
                     skip = (c == 0 and i == 0) or (c == COLS - 1 and i == 5)
-                    frame.append(f'<circle cx="{OX+c*W+x}" cy="{OY+r*H+y}" r="3.5" class="{"noscrew" if skip else "screw"}"/>')
+                    csk = (r == 0 and y == ys[0]) or (r == ROWS - 1 and y == ys[1])
+                    cls = "noscrew" if skip else ("csk" if csk else "screw")
+                    frame.append(f'<circle cx="{OX+c*W+x}" cy="{OY+r*H+y}" r="3.5" class="{cls}"/>')
     # maten staanders (onder)
     pts = [0, EDGE_W] + [p for sx in stiles for p in (sx - ST_W/2, sx + ST_W/2)] + [TW - EDGE_W, TW]
     for a, b in zip(pts[:-1], pts[1:]):
@@ -128,9 +134,11 @@ if FRAME:
     notes += [
         "ACHTERAANZICHT (kant met bussen en connectoren).",
         "Laag 1 (tegen panelen, liggend): 2× 18×44 rand-regels en 3× 18×69 naad-regels, alle 944 lang (980 − 2×18).",
-        "Laag 2 (achter laag 1, staand): 4× 18×44 staanders, 980 lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.",
+        "Laag 2 (achter laag 1, staand): 4× 18×44 staanders, 944 lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.",
+        "Boven- en onderlat: 18×18, 944 lang, in laag 2 op de rand-regel; staanders stoten ertegen. Lijm + 3,5×30 in de regel, 4×50 in elke staander en randlat.",
         "Randlatten links en rechts: 18 breed × 36 diep (2× 18×18 verlijmd), 980 lang, tegen de kopse kanten van de regels; lijm + 2× 4×50 per regel, voorboren.",
         "Bouten: per paneel per rij bus 1, 3, 4, 6 — behalve aan de buitenranden: daar bus 2 i.p.v. 1 (links) en 5 i.p.v. 6 (rechts). Open rondje = niet gebruiken.",
+        "Bovenste en onderste busrij (wit rondje): VERZONKEN M4-bout zonder sluitring, kop verzonken in de regel; de boven-/onderlat zit 4,75 mm van het boutmidden.",
         "Bevestiging paneel: M4 bout door de regel (voorboren 4,5) in de bus, met sluitring. Lengte = 18 + insteekdiepte bus (meten!).",
     ]
 notes_svg = "\n".join(f'<text x="{OX}" y="{ny + i*10}" class="{"tb" if i == 0 else "t"}">{s}</text>'
@@ -159,6 +167,7 @@ svg = f'''<?xml version="1.0" encoding="UTF-8"?>
     .stile {{ fill:#a8692e; fill-opacity:0.55; stroke:#5c3510; stroke-width:0.4 }}
     .edge {{ fill:#7a4a1c; fill-opacity:0.6 }}
     .noscrew {{ fill:none; stroke:#333; stroke-width:0.5; stroke-dasharray:1,1 }}
+    .csk {{ fill:#fff; stroke:#333; stroke-width:0.6 }}
     .screw {{ fill:#333; stroke:#fff; stroke-width:0.4 }}
     .t {{ font-family:sans-serif; font-size:{FS}px; fill:#1a56b0 }}
     .tp {{ font-family:sans-serif; font-size:24px; font-weight:bold; fill:#bbb }}
