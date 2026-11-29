@@ -7,6 +7,7 @@ on:
     branches: [master]
     paths:
       - 'software/**'
+      - 'frame/**'
       - '.github/workflows/emulator.yml'
   workflow_dispatch:
 
@@ -40,6 +41,11 @@ jobs:
           ARDUINOJSON="$RUNNER_TEMP/ArduinoJson/src" software/emulator/build.sh
           # Every version gets its own file names for the browser cache
           sed -i "s/__VERSION__/${GITHUB_SHA::12}/g" software/emulator/web/index.html
+
+      - name: Frame-pagina erbij
+        run: |
+          mkdir -p software/emulator/web/frame
+          cp frame/frame.html software/emulator/web/frame/index.html
 
       - uses: actions/configure-pages@v5
 

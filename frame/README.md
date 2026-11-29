@@ -8,7 +8,7 @@ The labels in the drawings are in Dutch.
 | [panel.svg](panel.svg) | Mounting drawing of one panel (490 × 245): 12 mounting bushes Ø9.5 with M4 thread, 3 box headers |
 | [grid_2x4.svg](grid_2x4.svg) | The 8 panels butted together, with center-to-center dimensions of all 96 bushes |
 | [frame_2x4.svg](frame_2x4.svg) | The frame drawn over the grid (back view) |
-| [frame.html](frame.html) | Rotatable 3D model, cutting plan, bill of materials and assembly order |
+| [frame.html](frame.html) | Rotatable 3D model, cutting plan, bill of materials and assembly order. View it at https://sebastius.github.io/dotflipper/frame/ |
 | [frame.stl](frame.stl) | The frame as a 3D model (wood only) |
 | [tools/](tools) | Python scripts that generate all of the above |
 
