@@ -10,6 +10,7 @@ The labels in the drawings are in Dutch.
 | [frame_2x4.svg](frame_2x4.svg) | The frame drawn over the grid (back view) |
 | [frame.html](frame.html) | Rotatable 3D model, cutting plan, bill of materials and assembly order. View it at https://sebastius.github.io/dotflipper/frame/ |
 | [frame.stl](frame.stl) | The frame as a 3D model (wood only) |
+| [drill_templates.pdf](drill_templates.pdf) | 1:1 drilling templates for every lath type, on A4 strips to tape together, with a list of positions |
 | [tools/](tools) | Python scripts that generate all of the above |
 
 All SVGs are 1:1 in mm and open in Inkscape, with separate layers for panels, bushes, connectors, dimensions and frame.
@@ -47,6 +48,7 @@ python3 tools/panel_drawing.py
 python3 tools/grid_drawing.py           # grid_2x4.svg
 python3 tools/grid_drawing.py --frame   # frame_2x4.svg
 python3 tools/frame_stl.py
+python3 tools/drill_templates.py     # needs rsvg-convert
 ```
 
 Panel size, bush pattern and connector positions are at the top of each script.
