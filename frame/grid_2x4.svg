@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
      xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-     width="1115.0mm" height="1235.0mm" viewBox="0 0 1115.0 1235.0">
+     width="1112.0mm" height="1232.0mm" viewBox="0 0 1112.0 1232.0">
 <sodipodi:namedview id="nv" inkscape:document-units="mm" units="mm" pagecolor="#ffffff"/>
 <defs>
   <marker id="arr" viewBox="-4 -2 8 4" markerWidth="8" markerHeight="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
@@ -29,178 +29,178 @@
   </style>
 </defs>
 <g inkscape:groupmode="layer" inkscape:label="Panelen" id="l_panelen">
-<g id="paneel_1"><rect x="95.0" y="95.0" width="490.0" height="245.0" class="outline"/><text x="340.0" y="203.5" class="tp" text-anchor="middle">P1</text></g>
-<g id="paneel_2"><rect x="585.0" y="95.0" width="490.0" height="245.0" class="outline"/><text x="830.0" y="203.5" class="tp" text-anchor="middle">P2</text></g>
-<g id="paneel_3"><rect x="95.0" y="340.0" width="490.0" height="245.0" class="outline"/><text x="340.0" y="448.5" class="tp" text-anchor="middle">P3</text></g>
-<g id="paneel_4"><rect x="585.0" y="340.0" width="490.0" height="245.0" class="outline"/><text x="830.0" y="448.5" class="tp" text-anchor="middle">P4</text></g>
-<g id="paneel_5"><rect x="95.0" y="585.0" width="490.0" height="245.0" class="outline"/><text x="340.0" y="693.5" class="tp" text-anchor="middle">P5</text></g>
-<g id="paneel_6"><rect x="585.0" y="585.0" width="490.0" height="245.0" class="outline"/><text x="830.0" y="693.5" class="tp" text-anchor="middle">P6</text></g>
-<g id="paneel_7"><rect x="95.0" y="830.0" width="490.0" height="245.0" class="outline"/><text x="340.0" y="938.5" class="tp" text-anchor="middle">P7</text></g>
-<g id="paneel_8"><rect x="585.0" y="830.0" width="490.0" height="245.0" class="outline"/><text x="830.0" y="938.5" class="tp" text-anchor="middle">P8</text></g>
+<g id="paneel_1"><rect x="95.0" y="95.0" width="488.5" height="244.25" class="outline"/><text x="339.25" y="203.125" class="tp" text-anchor="middle">P1</text></g>
+<g id="paneel_2"><rect x="583.5" y="95.0" width="488.5" height="244.25" class="outline"/><text x="827.75" y="203.125" class="tp" text-anchor="middle">P2</text></g>
+<g id="paneel_3"><rect x="95.0" y="339.25" width="488.5" height="244.25" class="outline"/><text x="339.25" y="447.375" class="tp" text-anchor="middle">P3</text></g>
+<g id="paneel_4"><rect x="583.5" y="339.25" width="488.5" height="244.25" class="outline"/><text x="827.75" y="447.375" class="tp" text-anchor="middle">P4</text></g>
+<g id="paneel_5"><rect x="95.0" y="583.5" width="488.5" height="244.25" class="outline"/><text x="339.25" y="691.625" class="tp" text-anchor="middle">P5</text></g>
+<g id="paneel_6"><rect x="583.5" y="583.5" width="488.5" height="244.25" class="outline"/><text x="827.75" y="691.625" class="tp" text-anchor="middle">P6</text></g>
+<g id="paneel_7"><rect x="95.0" y="827.75" width="488.5" height="244.25" class="outline"/><text x="339.25" y="935.875" class="tp" text-anchor="middle">P7</text></g>
+<g id="paneel_8"><rect x="583.5" y="827.75" width="488.5" height="244.25" class="outline"/><text x="827.75" y="935.875" class="tp" text-anchor="middle">P8</text></g>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Montagebussen" id="l_bussen">
-<circle cx="118.9" cy="117.75" r="4.75" class="bus"/><circle cx="118.9" cy="117.75" r="2.0" class="hole"/><path d="M 111.9 117.75 H 125.9 M 118.9 110.75 V 124.75" class="center"/>
-<circle cx="195.15" cy="117.75" r="4.75" class="bus"/><circle cx="195.15" cy="117.75" r="2.0" class="hole"/><path d="M 188.15 117.75 H 202.15 M 195.15 110.75 V 124.75" class="center"/>
-<circle cx="286.65" cy="117.75" r="4.75" class="bus"/><circle cx="286.65" cy="117.75" r="2.0" class="hole"/><path d="M 279.65 117.75 H 293.65 M 286.65 110.75 V 124.75" class="center"/>
-<circle cx="393.35" cy="117.75" r="4.75" class="bus"/><circle cx="393.35" cy="117.75" r="2.0" class="hole"/><path d="M 386.35 117.75 H 400.35 M 393.35 110.75 V 124.75" class="center"/>
-<circle cx="484.85" cy="117.75" r="4.75" class="bus"/><circle cx="484.85" cy="117.75" r="2.0" class="hole"/><path d="M 477.85 117.75 H 491.85 M 484.85 110.75 V 124.75" class="center"/>
-<circle cx="561.1" cy="117.75" r="4.75" class="bus"/><circle cx="561.1" cy="117.75" r="2.0" class="hole"/><path d="M 554.1 117.75 H 568.1 M 561.1 110.75 V 124.75" class="center"/>
-<circle cx="118.9" cy="317.25" r="4.75" class="bus"/><circle cx="118.9" cy="317.25" r="2.0" class="hole"/><path d="M 111.9 317.25 H 125.9 M 118.9 310.25 V 324.25" class="center"/>
-<circle cx="195.15" cy="317.25" r="4.75" class="bus"/><circle cx="195.15" cy="317.25" r="2.0" class="hole"/><path d="M 188.15 317.25 H 202.15 M 195.15 310.25 V 324.25" class="center"/>
-<circle cx="286.65" cy="317.25" r="4.75" class="bus"/><circle cx="286.65" cy="317.25" r="2.0" class="hole"/><path d="M 279.65 317.25 H 293.65 M 286.65 310.25 V 324.25" class="center"/>
-<circle cx="393.35" cy="317.25" r="4.75" class="bus"/><circle cx="393.35" cy="317.25" r="2.0" class="hole"/><path d="M 386.35 317.25 H 400.35 M 393.35 310.25 V 324.25" class="center"/>
-<circle cx="484.85" cy="317.25" r="4.75" class="bus"/><circle cx="484.85" cy="317.25" r="2.0" class="hole"/><path d="M 477.85 317.25 H 491.85 M 484.85 310.25 V 324.25" class="center"/>
-<circle cx="561.1" cy="317.25" r="4.75" class="bus"/><circle cx="561.1" cy="317.25" r="2.0" class="hole"/><path d="M 554.1 317.25 H 568.1 M 561.1 310.25 V 324.25" class="center"/>
-<circle cx="608.9" cy="117.75" r="4.75" class="bus"/><circle cx="608.9" cy="117.75" r="2.0" class="hole"/><path d="M 601.9 117.75 H 615.9 M 608.9 110.75 V 124.75" class="center"/>
-<circle cx="685.15" cy="117.75" r="4.75" class="bus"/><circle cx="685.15" cy="117.75" r="2.0" class="hole"/><path d="M 678.15 117.75 H 692.15 M 685.15 110.75 V 124.75" class="center"/>
-<circle cx="776.65" cy="117.75" r="4.75" class="bus"/><circle cx="776.65" cy="117.75" r="2.0" class="hole"/><path d="M 769.65 117.75 H 783.65 M 776.65 110.75 V 124.75" class="center"/>
-<circle cx="883.35" cy="117.75" r="4.75" class="bus"/><circle cx="883.35" cy="117.75" r="2.0" class="hole"/><path d="M 876.35 117.75 H 890.35 M 883.35 110.75 V 124.75" class="center"/>
-<circle cx="974.85" cy="117.75" r="4.75" class="bus"/><circle cx="974.85" cy="117.75" r="2.0" class="hole"/><path d="M 967.85 117.75 H 981.85 M 974.85 110.75 V 124.75" class="center"/>
-<circle cx="1051.1" cy="117.75" r="4.75" class="bus"/><circle cx="1051.1" cy="117.75" r="2.0" class="hole"/><path d="M 1044.1 117.75 H 1058.1 M 1051.1 110.75 V 124.75" class="center"/>
-<circle cx="608.9" cy="317.25" r="4.75" class="bus"/><circle cx="608.9" cy="317.25" r="2.0" class="hole"/><path d="M 601.9 317.25 H 615.9 M 608.9 310.25 V 324.25" class="center"/>
-<circle cx="685.15" cy="317.25" r="4.75" class="bus"/><circle cx="685.15" cy="317.25" r="2.0" class="hole"/><path d="M 678.15 317.25 H 692.15 M 685.15 310.25 V 324.25" class="center"/>
-<circle cx="776.65" cy="317.25" r="4.75" class="bus"/><circle cx="776.65" cy="317.25" r="2.0" class="hole"/><path d="M 769.65 317.25 H 783.65 M 776.65 310.25 V 324.25" class="center"/>
-<circle cx="883.35" cy="317.25" r="4.75" class="bus"/><circle cx="883.35" cy="317.25" r="2.0" class="hole"/><path d="M 876.35 317.25 H 890.35 M 883.35 310.25 V 324.25" class="center"/>
-<circle cx="974.85" cy="317.25" r="4.75" class="bus"/><circle cx="974.85" cy="317.25" r="2.0" class="hole"/><path d="M 967.85 317.25 H 981.85 M 974.85 310.25 V 324.25" class="center"/>
-<circle cx="1051.1" cy="317.25" r="4.75" class="bus"/><circle cx="1051.1" cy="317.25" r="2.0" class="hole"/><path d="M 1044.1 317.25 H 1058.1 M 1051.1 310.25 V 324.25" class="center"/>
-<circle cx="118.9" cy="362.75" r="4.75" class="bus"/><circle cx="118.9" cy="362.75" r="2.0" class="hole"/><path d="M 111.9 362.75 H 125.9 M 118.9 355.75 V 369.75" class="center"/>
-<circle cx="195.15" cy="362.75" r="4.75" class="bus"/><circle cx="195.15" cy="362.75" r="2.0" class="hole"/><path d="M 188.15 362.75 H 202.15 M 195.15 355.75 V 369.75" class="center"/>
-<circle cx="286.65" cy="362.75" r="4.75" class="bus"/><circle cx="286.65" cy="362.75" r="2.0" class="hole"/><path d="M 279.65 362.75 H 293.65 M 286.65 355.75 V 369.75" class="center"/>
-<circle cx="393.35" cy="362.75" r="4.75" class="bus"/><circle cx="393.35" cy="362.75" r="2.0" class="hole"/><path d="M 386.35 362.75 H 400.35 M 393.35 355.75 V 369.75" class="center"/>
-<circle cx="484.85" cy="362.75" r="4.75" class="bus"/><circle cx="484.85" cy="362.75" r="2.0" class="hole"/><path d="M 477.85 362.75 H 491.85 M 484.85 355.75 V 369.75" class="center"/>
-<circle cx="561.1" cy="362.75" r="4.75" class="bus"/><circle cx="561.1" cy="362.75" r="2.0" class="hole"/><path d="M 554.1 362.75 H 568.1 M 561.1 355.75 V 369.75" class="center"/>
-<circle cx="118.9" cy="562.25" r="4.75" class="bus"/><circle cx="118.9" cy="562.25" r="2.0" class="hole"/><path d="M 111.9 562.25 H 125.9 M 118.9 555.25 V 569.25" class="center"/>
-<circle cx="195.15" cy="562.25" r="4.75" class="bus"/><circle cx="195.15" cy="562.25" r="2.0" class="hole"/><path d="M 188.15 562.25 H 202.15 M 195.15 555.25 V 569.25" class="center"/>
-<circle cx="286.65" cy="562.25" r="4.75" class="bus"/><circle cx="286.65" cy="562.25" r="2.0" class="hole"/><path d="M 279.65 562.25 H 293.65 M 286.65 555.25 V 569.25" class="center"/>
-<circle cx="393.35" cy="562.25" r="4.75" class="bus"/><circle cx="393.35" cy="562.25" r="2.0" class="hole"/><path d="M 386.35 562.25 H 400.35 M 393.35 555.25 V 569.25" class="center"/>
-<circle cx="484.85" cy="562.25" r="4.75" class="bus"/><circle cx="484.85" cy="562.25" r="2.0" class="hole"/><path d="M 477.85 562.25 H 491.85 M 484.85 555.25 V 569.25" class="center"/>
-<circle cx="561.1" cy="562.25" r="4.75" class="bus"/><circle cx="561.1" cy="562.25" r="2.0" class="hole"/><path d="M 554.1 562.25 H 568.1 M 561.1 555.25 V 569.25" class="center"/>
-<circle cx="608.9" cy="362.75" r="4.75" class="bus"/><circle cx="608.9" cy="362.75" r="2.0" class="hole"/><path d="M 601.9 362.75 H 615.9 M 608.9 355.75 V 369.75" class="center"/>
-<circle cx="685.15" cy="362.75" r="4.75" class="bus"/><circle cx="685.15" cy="362.75" r="2.0" class="hole"/><path d="M 678.15 362.75 H 692.15 M 685.15 355.75 V 369.75" class="center"/>
-<circle cx="776.65" cy="362.75" r="4.75" class="bus"/><circle cx="776.65" cy="362.75" r="2.0" class="hole"/><path d="M 769.65 362.75 H 783.65 M 776.65 355.75 V 369.75" class="center"/>
-<circle cx="883.35" cy="362.75" r="4.75" class="bus"/><circle cx="883.35" cy="362.75" r="2.0" class="hole"/><path d="M 876.35 362.75 H 890.35 M 883.35 355.75 V 369.75" class="center"/>
-<circle cx="974.85" cy="362.75" r="4.75" class="bus"/><circle cx="974.85" cy="362.75" r="2.0" class="hole"/><path d="M 967.85 362.75 H 981.85 M 974.85 355.75 V 369.75" class="center"/>
-<circle cx="1051.1" cy="362.75" r="4.75" class="bus"/><circle cx="1051.1" cy="362.75" r="2.0" class="hole"/><path d="M 1044.1 362.75 H 1058.1 M 1051.1 355.75 V 369.75" class="center"/>
-<circle cx="608.9" cy="562.25" r="4.75" class="bus"/><circle cx="608.9" cy="562.25" r="2.0" class="hole"/><path d="M 601.9 562.25 H 615.9 M 608.9 555.25 V 569.25" class="center"/>
-<circle cx="685.15" cy="562.25" r="4.75" class="bus"/><circle cx="685.15" cy="562.25" r="2.0" class="hole"/><path d="M 678.15 562.25 H 692.15 M 685.15 555.25 V 569.25" class="center"/>
-<circle cx="776.65" cy="562.25" r="4.75" class="bus"/><circle cx="776.65" cy="562.25" r="2.0" class="hole"/><path d="M 769.65 562.25 H 783.65 M 776.65 555.25 V 569.25" class="center"/>
-<circle cx="883.35" cy="562.25" r="4.75" class="bus"/><circle cx="883.35" cy="562.25" r="2.0" class="hole"/><path d="M 876.35 562.25 H 890.35 M 883.35 555.25 V 569.25" class="center"/>
-<circle cx="974.85" cy="562.25" r="4.75" class="bus"/><circle cx="974.85" cy="562.25" r="2.0" class="hole"/><path d="M 967.85 562.25 H 981.85 M 974.85 555.25 V 569.25" class="center"/>
-<circle cx="1051.1" cy="562.25" r="4.75" class="bus"/><circle cx="1051.1" cy="562.25" r="2.0" class="hole"/><path d="M 1044.1 562.25 H 1058.1 M 1051.1 555.25 V 569.25" class="center"/>
-<circle cx="118.9" cy="607.75" r="4.75" class="bus"/><circle cx="118.9" cy="607.75" r="2.0" class="hole"/><path d="M 111.9 607.75 H 125.9 M 118.9 600.75 V 614.75" class="center"/>
-<circle cx="195.15" cy="607.75" r="4.75" class="bus"/><circle cx="195.15" cy="607.75" r="2.0" class="hole"/><path d="M 188.15 607.75 H 202.15 M 195.15 600.75 V 614.75" class="center"/>
-<circle cx="286.65" cy="607.75" r="4.75" class="bus"/><circle cx="286.65" cy="607.75" r="2.0" class="hole"/><path d="M 279.65 607.75 H 293.65 M 286.65 600.75 V 614.75" class="center"/>
-<circle cx="393.35" cy="607.75" r="4.75" class="bus"/><circle cx="393.35" cy="607.75" r="2.0" class="hole"/><path d="M 386.35 607.75 H 400.35 M 393.35 600.75 V 614.75" class="center"/>
-<circle cx="484.85" cy="607.75" r="4.75" class="bus"/><circle cx="484.85" cy="607.75" r="2.0" class="hole"/><path d="M 477.85 607.75 H 491.85 M 484.85 600.75 V 614.75" class="center"/>
-<circle cx="561.1" cy="607.75" r="4.75" class="bus"/><circle cx="561.1" cy="607.75" r="2.0" class="hole"/><path d="M 554.1 607.75 H 568.1 M 561.1 600.75 V 614.75" class="center"/>
-<circle cx="118.9" cy="807.25" r="4.75" class="bus"/><circle cx="118.9" cy="807.25" r="2.0" class="hole"/><path d="M 111.9 807.25 H 125.9 M 118.9 800.25 V 814.25" class="center"/>
-<circle cx="195.15" cy="807.25" r="4.75" class="bus"/><circle cx="195.15" cy="807.25" r="2.0" class="hole"/><path d="M 188.15 807.25 H 202.15 M 195.15 800.25 V 814.25" class="center"/>
-<circle cx="286.65" cy="807.25" r="4.75" class="bus"/><circle cx="286.65" cy="807.25" r="2.0" class="hole"/><path d="M 279.65 807.25 H 293.65 M 286.65 800.25 V 814.25" class="center"/>
-<circle cx="393.35" cy="807.25" r="4.75" class="bus"/><circle cx="393.35" cy="807.25" r="2.0" class="hole"/><path d="M 386.35 807.25 H 400.35 M 393.35 800.25 V 814.25" class="center"/>
-<circle cx="484.85" cy="807.25" r="4.75" class="bus"/><circle cx="484.85" cy="807.25" r="2.0" class="hole"/><path d="M 477.85 807.25 H 491.85 M 484.85 800.25 V 814.25" class="center"/>
-<circle cx="561.1" cy="807.25" r="4.75" class="bus"/><circle cx="561.1" cy="807.25" r="2.0" class="hole"/><path d="M 554.1 807.25 H 568.1 M 561.1 800.25 V 814.25" class="center"/>
-<circle cx="608.9" cy="607.75" r="4.75" class="bus"/><circle cx="608.9" cy="607.75" r="2.0" class="hole"/><path d="M 601.9 607.75 H 615.9 M 608.9 600.75 V 614.75" class="center"/>
-<circle cx="685.15" cy="607.75" r="4.75" class="bus"/><circle cx="685.15" cy="607.75" r="2.0" class="hole"/><path d="M 678.15 607.75 H 692.15 M 685.15 600.75 V 614.75" class="center"/>
-<circle cx="776.65" cy="607.75" r="4.75" class="bus"/><circle cx="776.65" cy="607.75" r="2.0" class="hole"/><path d="M 769.65 607.75 H 783.65 M 776.65 600.75 V 614.75" class="center"/>
-<circle cx="883.35" cy="607.75" r="4.75" class="bus"/><circle cx="883.35" cy="607.75" r="2.0" class="hole"/><path d="M 876.35 607.75 H 890.35 M 883.35 600.75 V 614.75" class="center"/>
-<circle cx="974.85" cy="607.75" r="4.75" class="bus"/><circle cx="974.85" cy="607.75" r="2.0" class="hole"/><path d="M 967.85 607.75 H 981.85 M 974.85 600.75 V 614.75" class="center"/>
-<circle cx="1051.1" cy="607.75" r="4.75" class="bus"/><circle cx="1051.1" cy="607.75" r="2.0" class="hole"/><path d="M 1044.1 607.75 H 1058.1 M 1051.1 600.75 V 614.75" class="center"/>
-<circle cx="608.9" cy="807.25" r="4.75" class="bus"/><circle cx="608.9" cy="807.25" r="2.0" class="hole"/><path d="M 601.9 807.25 H 615.9 M 608.9 800.25 V 814.25" class="center"/>
-<circle cx="685.15" cy="807.25" r="4.75" class="bus"/><circle cx="685.15" cy="807.25" r="2.0" class="hole"/><path d="M 678.15 807.25 H 692.15 M 685.15 800.25 V 814.25" class="center"/>
-<circle cx="776.65" cy="807.25" r="4.75" class="bus"/><circle cx="776.65" cy="807.25" r="2.0" class="hole"/><path d="M 769.65 807.25 H 783.65 M 776.65 800.25 V 814.25" class="center"/>
-<circle cx="883.35" cy="807.25" r="4.75" class="bus"/><circle cx="883.35" cy="807.25" r="2.0" class="hole"/><path d="M 876.35 807.25 H 890.35 M 883.35 800.25 V 814.25" class="center"/>
-<circle cx="974.85" cy="807.25" r="4.75" class="bus"/><circle cx="974.85" cy="807.25" r="2.0" class="hole"/><path d="M 967.85 807.25 H 981.85 M 974.85 800.25 V 814.25" class="center"/>
-<circle cx="1051.1" cy="807.25" r="4.75" class="bus"/><circle cx="1051.1" cy="807.25" r="2.0" class="hole"/><path d="M 1044.1 807.25 H 1058.1 M 1051.1 800.25 V 814.25" class="center"/>
-<circle cx="118.9" cy="852.75" r="4.75" class="bus"/><circle cx="118.9" cy="852.75" r="2.0" class="hole"/><path d="M 111.9 852.75 H 125.9 M 118.9 845.75 V 859.75" class="center"/>
-<circle cx="195.15" cy="852.75" r="4.75" class="bus"/><circle cx="195.15" cy="852.75" r="2.0" class="hole"/><path d="M 188.15 852.75 H 202.15 M 195.15 845.75 V 859.75" class="center"/>
-<circle cx="286.65" cy="852.75" r="4.75" class="bus"/><circle cx="286.65" cy="852.75" r="2.0" class="hole"/><path d="M 279.65 852.75 H 293.65 M 286.65 845.75 V 859.75" class="center"/>
-<circle cx="393.35" cy="852.75" r="4.75" class="bus"/><circle cx="393.35" cy="852.75" r="2.0" class="hole"/><path d="M 386.35 852.75 H 400.35 M 393.35 845.75 V 859.75" class="center"/>
-<circle cx="484.85" cy="852.75" r="4.75" class="bus"/><circle cx="484.85" cy="852.75" r="2.0" class="hole"/><path d="M 477.85 852.75 H 491.85 M 484.85 845.75 V 859.75" class="center"/>
-<circle cx="561.1" cy="852.75" r="4.75" class="bus"/><circle cx="561.1" cy="852.75" r="2.0" class="hole"/><path d="M 554.1 852.75 H 568.1 M 561.1 845.75 V 859.75" class="center"/>
-<circle cx="118.9" cy="1052.25" r="4.75" class="bus"/><circle cx="118.9" cy="1052.25" r="2.0" class="hole"/><path d="M 111.9 1052.25 H 125.9 M 118.9 1045.25 V 1059.25" class="center"/>
-<circle cx="195.15" cy="1052.25" r="4.75" class="bus"/><circle cx="195.15" cy="1052.25" r="2.0" class="hole"/><path d="M 188.15 1052.25 H 202.15 M 195.15 1045.25 V 1059.25" class="center"/>
-<circle cx="286.65" cy="1052.25" r="4.75" class="bus"/><circle cx="286.65" cy="1052.25" r="2.0" class="hole"/><path d="M 279.65 1052.25 H 293.65 M 286.65 1045.25 V 1059.25" class="center"/>
-<circle cx="393.35" cy="1052.25" r="4.75" class="bus"/><circle cx="393.35" cy="1052.25" r="2.0" class="hole"/><path d="M 386.35 1052.25 H 400.35 M 393.35 1045.25 V 1059.25" class="center"/>
-<circle cx="484.85" cy="1052.25" r="4.75" class="bus"/><circle cx="484.85" cy="1052.25" r="2.0" class="hole"/><path d="M 477.85 1052.25 H 491.85 M 484.85 1045.25 V 1059.25" class="center"/>
-<circle cx="561.1" cy="1052.25" r="4.75" class="bus"/><circle cx="561.1" cy="1052.25" r="2.0" class="hole"/><path d="M 554.1 1052.25 H 568.1 M 561.1 1045.25 V 1059.25" class="center"/>
-<circle cx="608.9" cy="852.75" r="4.75" class="bus"/><circle cx="608.9" cy="852.75" r="2.0" class="hole"/><path d="M 601.9 852.75 H 615.9 M 608.9 845.75 V 859.75" class="center"/>
-<circle cx="685.15" cy="852.75" r="4.75" class="bus"/><circle cx="685.15" cy="852.75" r="2.0" class="hole"/><path d="M 678.15 852.75 H 692.15 M 685.15 845.75 V 859.75" class="center"/>
-<circle cx="776.65" cy="852.75" r="4.75" class="bus"/><circle cx="776.65" cy="852.75" r="2.0" class="hole"/><path d="M 769.65 852.75 H 783.65 M 776.65 845.75 V 859.75" class="center"/>
-<circle cx="883.35" cy="852.75" r="4.75" class="bus"/><circle cx="883.35" cy="852.75" r="2.0" class="hole"/><path d="M 876.35 852.75 H 890.35 M 883.35 845.75 V 859.75" class="center"/>
-<circle cx="974.85" cy="852.75" r="4.75" class="bus"/><circle cx="974.85" cy="852.75" r="2.0" class="hole"/><path d="M 967.85 852.75 H 981.85 M 974.85 845.75 V 859.75" class="center"/>
-<circle cx="1051.1" cy="852.75" r="4.75" class="bus"/><circle cx="1051.1" cy="852.75" r="2.0" class="hole"/><path d="M 1044.1 852.75 H 1058.1 M 1051.1 845.75 V 859.75" class="center"/>
-<circle cx="608.9" cy="1052.25" r="4.75" class="bus"/><circle cx="608.9" cy="1052.25" r="2.0" class="hole"/><path d="M 601.9 1052.25 H 615.9 M 608.9 1045.25 V 1059.25" class="center"/>
-<circle cx="685.15" cy="1052.25" r="4.75" class="bus"/><circle cx="685.15" cy="1052.25" r="2.0" class="hole"/><path d="M 678.15 1052.25 H 692.15 M 685.15 1045.25 V 1059.25" class="center"/>
-<circle cx="776.65" cy="1052.25" r="4.75" class="bus"/><circle cx="776.65" cy="1052.25" r="2.0" class="hole"/><path d="M 769.65 1052.25 H 783.65 M 776.65 1045.25 V 1059.25" class="center"/>
-<circle cx="883.35" cy="1052.25" r="4.75" class="bus"/><circle cx="883.35" cy="1052.25" r="2.0" class="hole"/><path d="M 876.35 1052.25 H 890.35 M 883.35 1045.25 V 1059.25" class="center"/>
-<circle cx="974.85" cy="1052.25" r="4.75" class="bus"/><circle cx="974.85" cy="1052.25" r="2.0" class="hole"/><path d="M 967.85 1052.25 H 981.85 M 974.85 1045.25 V 1059.25" class="center"/>
-<circle cx="1051.1" cy="1052.25" r="4.75" class="bus"/><circle cx="1051.1" cy="1052.25" r="2.0" class="hole"/><path d="M 1044.1 1052.25 H 1058.1 M 1051.1 1045.25 V 1059.25" class="center"/>
+<circle cx="118.25" cy="118.125" r="4.75" class="bus"/><circle cx="118.25" cy="118.125" r="2.0" class="hole"/><path d="M 111.25 118.125 H 125.25 M 118.25 111.125 V 125.125" class="center"/>
+<circle cx="194.5" cy="118.125" r="4.75" class="bus"/><circle cx="194.5" cy="118.125" r="2.0" class="hole"/><path d="M 187.5 118.125 H 201.5 M 194.5 111.125 V 125.125" class="center"/>
+<circle cx="286.0" cy="118.125" r="4.75" class="bus"/><circle cx="286.0" cy="118.125" r="2.0" class="hole"/><path d="M 279.0 118.125 H 293.0 M 286.0 111.125 V 125.125" class="center"/>
+<circle cx="392.5" cy="118.125" r="4.75" class="bus"/><circle cx="392.5" cy="118.125" r="2.0" class="hole"/><path d="M 385.5 118.125 H 399.5 M 392.5 111.125 V 125.125" class="center"/>
+<circle cx="484.0" cy="118.125" r="4.75" class="bus"/><circle cx="484.0" cy="118.125" r="2.0" class="hole"/><path d="M 477.0 118.125 H 491.0 M 484.0 111.125 V 125.125" class="center"/>
+<circle cx="560.25" cy="118.125" r="4.75" class="bus"/><circle cx="560.25" cy="118.125" r="2.0" class="hole"/><path d="M 553.25 118.125 H 567.25 M 560.25 111.125 V 125.125" class="center"/>
+<circle cx="118.25" cy="316.125" r="4.75" class="bus"/><circle cx="118.25" cy="316.125" r="2.0" class="hole"/><path d="M 111.25 316.125 H 125.25 M 118.25 309.125 V 323.125" class="center"/>
+<circle cx="194.5" cy="316.125" r="4.75" class="bus"/><circle cx="194.5" cy="316.125" r="2.0" class="hole"/><path d="M 187.5 316.125 H 201.5 M 194.5 309.125 V 323.125" class="center"/>
+<circle cx="286.0" cy="316.125" r="4.75" class="bus"/><circle cx="286.0" cy="316.125" r="2.0" class="hole"/><path d="M 279.0 316.125 H 293.0 M 286.0 309.125 V 323.125" class="center"/>
+<circle cx="392.5" cy="316.125" r="4.75" class="bus"/><circle cx="392.5" cy="316.125" r="2.0" class="hole"/><path d="M 385.5 316.125 H 399.5 M 392.5 309.125 V 323.125" class="center"/>
+<circle cx="484.0" cy="316.125" r="4.75" class="bus"/><circle cx="484.0" cy="316.125" r="2.0" class="hole"/><path d="M 477.0 316.125 H 491.0 M 484.0 309.125 V 323.125" class="center"/>
+<circle cx="560.25" cy="316.125" r="4.75" class="bus"/><circle cx="560.25" cy="316.125" r="2.0" class="hole"/><path d="M 553.25 316.125 H 567.25 M 560.25 309.125 V 323.125" class="center"/>
+<circle cx="606.75" cy="118.125" r="4.75" class="bus"/><circle cx="606.75" cy="118.125" r="2.0" class="hole"/><path d="M 599.75 118.125 H 613.75 M 606.75 111.125 V 125.125" class="center"/>
+<circle cx="683.0" cy="118.125" r="4.75" class="bus"/><circle cx="683.0" cy="118.125" r="2.0" class="hole"/><path d="M 676.0 118.125 H 690.0 M 683.0 111.125 V 125.125" class="center"/>
+<circle cx="774.5" cy="118.125" r="4.75" class="bus"/><circle cx="774.5" cy="118.125" r="2.0" class="hole"/><path d="M 767.5 118.125 H 781.5 M 774.5 111.125 V 125.125" class="center"/>
+<circle cx="881.0" cy="118.125" r="4.75" class="bus"/><circle cx="881.0" cy="118.125" r="2.0" class="hole"/><path d="M 874.0 118.125 H 888.0 M 881.0 111.125 V 125.125" class="center"/>
+<circle cx="972.5" cy="118.125" r="4.75" class="bus"/><circle cx="972.5" cy="118.125" r="2.0" class="hole"/><path d="M 965.5 118.125 H 979.5 M 972.5 111.125 V 125.125" class="center"/>
+<circle cx="1048.75" cy="118.125" r="4.75" class="bus"/><circle cx="1048.75" cy="118.125" r="2.0" class="hole"/><path d="M 1041.75 118.125 H 1055.75 M 1048.75 111.125 V 125.125" class="center"/>
+<circle cx="606.75" cy="316.125" r="4.75" class="bus"/><circle cx="606.75" cy="316.125" r="2.0" class="hole"/><path d="M 599.75 316.125 H 613.75 M 606.75 309.125 V 323.125" class="center"/>
+<circle cx="683.0" cy="316.125" r="4.75" class="bus"/><circle cx="683.0" cy="316.125" r="2.0" class="hole"/><path d="M 676.0 316.125 H 690.0 M 683.0 309.125 V 323.125" class="center"/>
+<circle cx="774.5" cy="316.125" r="4.75" class="bus"/><circle cx="774.5" cy="316.125" r="2.0" class="hole"/><path d="M 767.5 316.125 H 781.5 M 774.5 309.125 V 323.125" class="center"/>
+<circle cx="881.0" cy="316.125" r="4.75" class="bus"/><circle cx="881.0" cy="316.125" r="2.0" class="hole"/><path d="M 874.0 316.125 H 888.0 M 881.0 309.125 V 323.125" class="center"/>
+<circle cx="972.5" cy="316.125" r="4.75" class="bus"/><circle cx="972.5" cy="316.125" r="2.0" class="hole"/><path d="M 965.5 316.125 H 979.5 M 972.5 309.125 V 323.125" class="center"/>
+<circle cx="1048.75" cy="316.125" r="4.75" class="bus"/><circle cx="1048.75" cy="316.125" r="2.0" class="hole"/><path d="M 1041.75 316.125 H 1055.75 M 1048.75 309.125 V 323.125" class="center"/>
+<circle cx="118.25" cy="362.375" r="4.75" class="bus"/><circle cx="118.25" cy="362.375" r="2.0" class="hole"/><path d="M 111.25 362.375 H 125.25 M 118.25 355.375 V 369.375" class="center"/>
+<circle cx="194.5" cy="362.375" r="4.75" class="bus"/><circle cx="194.5" cy="362.375" r="2.0" class="hole"/><path d="M 187.5 362.375 H 201.5 M 194.5 355.375 V 369.375" class="center"/>
+<circle cx="286.0" cy="362.375" r="4.75" class="bus"/><circle cx="286.0" cy="362.375" r="2.0" class="hole"/><path d="M 279.0 362.375 H 293.0 M 286.0 355.375 V 369.375" class="center"/>
+<circle cx="392.5" cy="362.375" r="4.75" class="bus"/><circle cx="392.5" cy="362.375" r="2.0" class="hole"/><path d="M 385.5 362.375 H 399.5 M 392.5 355.375 V 369.375" class="center"/>
+<circle cx="484.0" cy="362.375" r="4.75" class="bus"/><circle cx="484.0" cy="362.375" r="2.0" class="hole"/><path d="M 477.0 362.375 H 491.0 M 484.0 355.375 V 369.375" class="center"/>
+<circle cx="560.25" cy="362.375" r="4.75" class="bus"/><circle cx="560.25" cy="362.375" r="2.0" class="hole"/><path d="M 553.25 362.375 H 567.25 M 560.25 355.375 V 369.375" class="center"/>
+<circle cx="118.25" cy="560.375" r="4.75" class="bus"/><circle cx="118.25" cy="560.375" r="2.0" class="hole"/><path d="M 111.25 560.375 H 125.25 M 118.25 553.375 V 567.375" class="center"/>
+<circle cx="194.5" cy="560.375" r="4.75" class="bus"/><circle cx="194.5" cy="560.375" r="2.0" class="hole"/><path d="M 187.5 560.375 H 201.5 M 194.5 553.375 V 567.375" class="center"/>
+<circle cx="286.0" cy="560.375" r="4.75" class="bus"/><circle cx="286.0" cy="560.375" r="2.0" class="hole"/><path d="M 279.0 560.375 H 293.0 M 286.0 553.375 V 567.375" class="center"/>
+<circle cx="392.5" cy="560.375" r="4.75" class="bus"/><circle cx="392.5" cy="560.375" r="2.0" class="hole"/><path d="M 385.5 560.375 H 399.5 M 392.5 553.375 V 567.375" class="center"/>
+<circle cx="484.0" cy="560.375" r="4.75" class="bus"/><circle cx="484.0" cy="560.375" r="2.0" class="hole"/><path d="M 477.0 560.375 H 491.0 M 484.0 553.375 V 567.375" class="center"/>
+<circle cx="560.25" cy="560.375" r="4.75" class="bus"/><circle cx="560.25" cy="560.375" r="2.0" class="hole"/><path d="M 553.25 560.375 H 567.25 M 560.25 553.375 V 567.375" class="center"/>
+<circle cx="606.75" cy="362.375" r="4.75" class="bus"/><circle cx="606.75" cy="362.375" r="2.0" class="hole"/><path d="M 599.75 362.375 H 613.75 M 606.75 355.375 V 369.375" class="center"/>
+<circle cx="683.0" cy="362.375" r="4.75" class="bus"/><circle cx="683.0" cy="362.375" r="2.0" class="hole"/><path d="M 676.0 362.375 H 690.0 M 683.0 355.375 V 369.375" class="center"/>
+<circle cx="774.5" cy="362.375" r="4.75" class="bus"/><circle cx="774.5" cy="362.375" r="2.0" class="hole"/><path d="M 767.5 362.375 H 781.5 M 774.5 355.375 V 369.375" class="center"/>
+<circle cx="881.0" cy="362.375" r="4.75" class="bus"/><circle cx="881.0" cy="362.375" r="2.0" class="hole"/><path d="M 874.0 362.375 H 888.0 M 881.0 355.375 V 369.375" class="center"/>
+<circle cx="972.5" cy="362.375" r="4.75" class="bus"/><circle cx="972.5" cy="362.375" r="2.0" class="hole"/><path d="M 965.5 362.375 H 979.5 M 972.5 355.375 V 369.375" class="center"/>
+<circle cx="1048.75" cy="362.375" r="4.75" class="bus"/><circle cx="1048.75" cy="362.375" r="2.0" class="hole"/><path d="M 1041.75 362.375 H 1055.75 M 1048.75 355.375 V 369.375" class="center"/>
+<circle cx="606.75" cy="560.375" r="4.75" class="bus"/><circle cx="606.75" cy="560.375" r="2.0" class="hole"/><path d="M 599.75 560.375 H 613.75 M 606.75 553.375 V 567.375" class="center"/>
+<circle cx="683.0" cy="560.375" r="4.75" class="bus"/><circle cx="683.0" cy="560.375" r="2.0" class="hole"/><path d="M 676.0 560.375 H 690.0 M 683.0 553.375 V 567.375" class="center"/>
+<circle cx="774.5" cy="560.375" r="4.75" class="bus"/><circle cx="774.5" cy="560.375" r="2.0" class="hole"/><path d="M 767.5 560.375 H 781.5 M 774.5 553.375 V 567.375" class="center"/>
+<circle cx="881.0" cy="560.375" r="4.75" class="bus"/><circle cx="881.0" cy="560.375" r="2.0" class="hole"/><path d="M 874.0 560.375 H 888.0 M 881.0 553.375 V 567.375" class="center"/>
+<circle cx="972.5" cy="560.375" r="4.75" class="bus"/><circle cx="972.5" cy="560.375" r="2.0" class="hole"/><path d="M 965.5 560.375 H 979.5 M 972.5 553.375 V 567.375" class="center"/>
+<circle cx="1048.75" cy="560.375" r="4.75" class="bus"/><circle cx="1048.75" cy="560.375" r="2.0" class="hole"/><path d="M 1041.75 560.375 H 1055.75 M 1048.75 553.375 V 567.375" class="center"/>
+<circle cx="118.25" cy="606.625" r="4.75" class="bus"/><circle cx="118.25" cy="606.625" r="2.0" class="hole"/><path d="M 111.25 606.625 H 125.25 M 118.25 599.625 V 613.625" class="center"/>
+<circle cx="194.5" cy="606.625" r="4.75" class="bus"/><circle cx="194.5" cy="606.625" r="2.0" class="hole"/><path d="M 187.5 606.625 H 201.5 M 194.5 599.625 V 613.625" class="center"/>
+<circle cx="286.0" cy="606.625" r="4.75" class="bus"/><circle cx="286.0" cy="606.625" r="2.0" class="hole"/><path d="M 279.0 606.625 H 293.0 M 286.0 599.625 V 613.625" class="center"/>
+<circle cx="392.5" cy="606.625" r="4.75" class="bus"/><circle cx="392.5" cy="606.625" r="2.0" class="hole"/><path d="M 385.5 606.625 H 399.5 M 392.5 599.625 V 613.625" class="center"/>
+<circle cx="484.0" cy="606.625" r="4.75" class="bus"/><circle cx="484.0" cy="606.625" r="2.0" class="hole"/><path d="M 477.0 606.625 H 491.0 M 484.0 599.625 V 613.625" class="center"/>
+<circle cx="560.25" cy="606.625" r="4.75" class="bus"/><circle cx="560.25" cy="606.625" r="2.0" class="hole"/><path d="M 553.25 606.625 H 567.25 M 560.25 599.625 V 613.625" class="center"/>
+<circle cx="118.25" cy="804.625" r="4.75" class="bus"/><circle cx="118.25" cy="804.625" r="2.0" class="hole"/><path d="M 111.25 804.625 H 125.25 M 118.25 797.625 V 811.625" class="center"/>
+<circle cx="194.5" cy="804.625" r="4.75" class="bus"/><circle cx="194.5" cy="804.625" r="2.0" class="hole"/><path d="M 187.5 804.625 H 201.5 M 194.5 797.625 V 811.625" class="center"/>
+<circle cx="286.0" cy="804.625" r="4.75" class="bus"/><circle cx="286.0" cy="804.625" r="2.0" class="hole"/><path d="M 279.0 804.625 H 293.0 M 286.0 797.625 V 811.625" class="center"/>
+<circle cx="392.5" cy="804.625" r="4.75" class="bus"/><circle cx="392.5" cy="804.625" r="2.0" class="hole"/><path d="M 385.5 804.625 H 399.5 M 392.5 797.625 V 811.625" class="center"/>
+<circle cx="484.0" cy="804.625" r="4.75" class="bus"/><circle cx="484.0" cy="804.625" r="2.0" class="hole"/><path d="M 477.0 804.625 H 491.0 M 484.0 797.625 V 811.625" class="center"/>
+<circle cx="560.25" cy="804.625" r="4.75" class="bus"/><circle cx="560.25" cy="804.625" r="2.0" class="hole"/><path d="M 553.25 804.625 H 567.25 M 560.25 797.625 V 811.625" class="center"/>
+<circle cx="606.75" cy="606.625" r="4.75" class="bus"/><circle cx="606.75" cy="606.625" r="2.0" class="hole"/><path d="M 599.75 606.625 H 613.75 M 606.75 599.625 V 613.625" class="center"/>
+<circle cx="683.0" cy="606.625" r="4.75" class="bus"/><circle cx="683.0" cy="606.625" r="2.0" class="hole"/><path d="M 676.0 606.625 H 690.0 M 683.0 599.625 V 613.625" class="center"/>
+<circle cx="774.5" cy="606.625" r="4.75" class="bus"/><circle cx="774.5" cy="606.625" r="2.0" class="hole"/><path d="M 767.5 606.625 H 781.5 M 774.5 599.625 V 613.625" class="center"/>
+<circle cx="881.0" cy="606.625" r="4.75" class="bus"/><circle cx="881.0" cy="606.625" r="2.0" class="hole"/><path d="M 874.0 606.625 H 888.0 M 881.0 599.625 V 613.625" class="center"/>
+<circle cx="972.5" cy="606.625" r="4.75" class="bus"/><circle cx="972.5" cy="606.625" r="2.0" class="hole"/><path d="M 965.5 606.625 H 979.5 M 972.5 599.625 V 613.625" class="center"/>
+<circle cx="1048.75" cy="606.625" r="4.75" class="bus"/><circle cx="1048.75" cy="606.625" r="2.0" class="hole"/><path d="M 1041.75 606.625 H 1055.75 M 1048.75 599.625 V 613.625" class="center"/>
+<circle cx="606.75" cy="804.625" r="4.75" class="bus"/><circle cx="606.75" cy="804.625" r="2.0" class="hole"/><path d="M 599.75 804.625 H 613.75 M 606.75 797.625 V 811.625" class="center"/>
+<circle cx="683.0" cy="804.625" r="4.75" class="bus"/><circle cx="683.0" cy="804.625" r="2.0" class="hole"/><path d="M 676.0 804.625 H 690.0 M 683.0 797.625 V 811.625" class="center"/>
+<circle cx="774.5" cy="804.625" r="4.75" class="bus"/><circle cx="774.5" cy="804.625" r="2.0" class="hole"/><path d="M 767.5 804.625 H 781.5 M 774.5 797.625 V 811.625" class="center"/>
+<circle cx="881.0" cy="804.625" r="4.75" class="bus"/><circle cx="881.0" cy="804.625" r="2.0" class="hole"/><path d="M 874.0 804.625 H 888.0 M 881.0 797.625 V 811.625" class="center"/>
+<circle cx="972.5" cy="804.625" r="4.75" class="bus"/><circle cx="972.5" cy="804.625" r="2.0" class="hole"/><path d="M 965.5 804.625 H 979.5 M 972.5 797.625 V 811.625" class="center"/>
+<circle cx="1048.75" cy="804.625" r="4.75" class="bus"/><circle cx="1048.75" cy="804.625" r="2.0" class="hole"/><path d="M 1041.75 804.625 H 1055.75 M 1048.75 797.625 V 811.625" class="center"/>
+<circle cx="118.25" cy="850.875" r="4.75" class="bus"/><circle cx="118.25" cy="850.875" r="2.0" class="hole"/><path d="M 111.25 850.875 H 125.25 M 118.25 843.875 V 857.875" class="center"/>
+<circle cx="194.5" cy="850.875" r="4.75" class="bus"/><circle cx="194.5" cy="850.875" r="2.0" class="hole"/><path d="M 187.5 850.875 H 201.5 M 194.5 843.875 V 857.875" class="center"/>
+<circle cx="286.0" cy="850.875" r="4.75" class="bus"/><circle cx="286.0" cy="850.875" r="2.0" class="hole"/><path d="M 279.0 850.875 H 293.0 M 286.0 843.875 V 857.875" class="center"/>
+<circle cx="392.5" cy="850.875" r="4.75" class="bus"/><circle cx="392.5" cy="850.875" r="2.0" class="hole"/><path d="M 385.5 850.875 H 399.5 M 392.5 843.875 V 857.875" class="center"/>
+<circle cx="484.0" cy="850.875" r="4.75" class="bus"/><circle cx="484.0" cy="850.875" r="2.0" class="hole"/><path d="M 477.0 850.875 H 491.0 M 484.0 843.875 V 857.875" class="center"/>
+<circle cx="560.25" cy="850.875" r="4.75" class="bus"/><circle cx="560.25" cy="850.875" r="2.0" class="hole"/><path d="M 553.25 850.875 H 567.25 M 560.25 843.875 V 857.875" class="center"/>
+<circle cx="118.25" cy="1048.875" r="4.75" class="bus"/><circle cx="118.25" cy="1048.875" r="2.0" class="hole"/><path d="M 111.25 1048.875 H 125.25 M 118.25 1041.875 V 1055.875" class="center"/>
+<circle cx="194.5" cy="1048.875" r="4.75" class="bus"/><circle cx="194.5" cy="1048.875" r="2.0" class="hole"/><path d="M 187.5 1048.875 H 201.5 M 194.5 1041.875 V 1055.875" class="center"/>
+<circle cx="286.0" cy="1048.875" r="4.75" class="bus"/><circle cx="286.0" cy="1048.875" r="2.0" class="hole"/><path d="M 279.0 1048.875 H 293.0 M 286.0 1041.875 V 1055.875" class="center"/>
+<circle cx="392.5" cy="1048.875" r="4.75" class="bus"/><circle cx="392.5" cy="1048.875" r="2.0" class="hole"/><path d="M 385.5 1048.875 H 399.5 M 392.5 1041.875 V 1055.875" class="center"/>
+<circle cx="484.0" cy="1048.875" r="4.75" class="bus"/><circle cx="484.0" cy="1048.875" r="2.0" class="hole"/><path d="M 477.0 1048.875 H 491.0 M 484.0 1041.875 V 1055.875" class="center"/>
+<circle cx="560.25" cy="1048.875" r="4.75" class="bus"/><circle cx="560.25" cy="1048.875" r="2.0" class="hole"/><path d="M 553.25 1048.875 H 567.25 M 560.25 1041.875 V 1055.875" class="center"/>
+<circle cx="606.75" cy="850.875" r="4.75" class="bus"/><circle cx="606.75" cy="850.875" r="2.0" class="hole"/><path d="M 599.75 850.875 H 613.75 M 606.75 843.875 V 857.875" class="center"/>
+<circle cx="683.0" cy="850.875" r="4.75" class="bus"/><circle cx="683.0" cy="850.875" r="2.0" class="hole"/><path d="M 676.0 850.875 H 690.0 M 683.0 843.875 V 857.875" class="center"/>
+<circle cx="774.5" cy="850.875" r="4.75" class="bus"/><circle cx="774.5" cy="850.875" r="2.0" class="hole"/><path d="M 767.5 850.875 H 781.5 M 774.5 843.875 V 857.875" class="center"/>
+<circle cx="881.0" cy="850.875" r="4.75" class="bus"/><circle cx="881.0" cy="850.875" r="2.0" class="hole"/><path d="M 874.0 850.875 H 888.0 M 881.0 843.875 V 857.875" class="center"/>
+<circle cx="972.5" cy="850.875" r="4.75" class="bus"/><circle cx="972.5" cy="850.875" r="2.0" class="hole"/><path d="M 965.5 850.875 H 979.5 M 972.5 843.875 V 857.875" class="center"/>
+<circle cx="1048.75" cy="850.875" r="4.75" class="bus"/><circle cx="1048.75" cy="850.875" r="2.0" class="hole"/><path d="M 1041.75 850.875 H 1055.75 M 1048.75 843.875 V 857.875" class="center"/>
+<circle cx="606.75" cy="1048.875" r="4.75" class="bus"/><circle cx="606.75" cy="1048.875" r="2.0" class="hole"/><path d="M 599.75 1048.875 H 613.75 M 606.75 1041.875 V 1055.875" class="center"/>
+<circle cx="683.0" cy="1048.875" r="4.75" class="bus"/><circle cx="683.0" cy="1048.875" r="2.0" class="hole"/><path d="M 676.0 1048.875 H 690.0 M 683.0 1041.875 V 1055.875" class="center"/>
+<circle cx="774.5" cy="1048.875" r="4.75" class="bus"/><circle cx="774.5" cy="1048.875" r="2.0" class="hole"/><path d="M 767.5 1048.875 H 781.5 M 774.5 1041.875 V 1055.875" class="center"/>
+<circle cx="881.0" cy="1048.875" r="4.75" class="bus"/><circle cx="881.0" cy="1048.875" r="2.0" class="hole"/><path d="M 874.0 1048.875 H 888.0 M 881.0 1041.875 V 1055.875" class="center"/>
+<circle cx="972.5" cy="1048.875" r="4.75" class="bus"/><circle cx="972.5" cy="1048.875" r="2.0" class="hole"/><path d="M 965.5 1048.875 H 979.5 M 972.5 1041.875 V 1055.875" class="center"/>
+<circle cx="1048.75" cy="1048.875" r="4.75" class="bus"/><circle cx="1048.75" cy="1048.875" r="2.0" class="hole"/><path d="M 1041.75 1048.875 H 1055.75 M 1048.75 1041.875 V 1055.875" class="center"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Connectoren" id="l_connectoren">
-<rect x="312.1" y="210.55" width="55.8" height="13.9" class="zone"/><rect x="314.6" y="213.05" width="50.8" height="8.9" class="bh"/>
-<rect x="525.6" y="155.0" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="157.5" width="8.9" height="27.94" class="bh"/>
-<rect x="525.6" y="247.06" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="249.56" width="8.9" height="27.94" class="bh"/>
-<rect x="802.1" y="210.55" width="55.8" height="13.9" class="zone"/><rect x="804.6" y="213.05" width="50.8" height="8.9" class="bh"/>
-<rect x="1015.6" y="155.0" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="157.5" width="8.9" height="27.94" class="bh"/>
-<rect x="1015.6" y="247.06" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="249.56" width="8.9" height="27.94" class="bh"/>
-<rect x="312.1" y="455.55" width="55.8" height="13.9" class="zone"/><rect x="314.6" y="458.05" width="50.8" height="8.9" class="bh"/>
-<rect x="525.6" y="400.0" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="402.5" width="8.9" height="27.94" class="bh"/>
-<rect x="525.6" y="492.06" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="494.56" width="8.9" height="27.94" class="bh"/>
-<rect x="802.1" y="455.55" width="55.8" height="13.9" class="zone"/><rect x="804.6" y="458.05" width="50.8" height="8.9" class="bh"/>
-<rect x="1015.6" y="400.0" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="402.5" width="8.9" height="27.94" class="bh"/>
-<rect x="1015.6" y="492.06" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="494.56" width="8.9" height="27.94" class="bh"/>
-<rect x="312.1" y="700.55" width="55.8" height="13.9" class="zone"/><rect x="314.6" y="703.05" width="50.8" height="8.9" class="bh"/>
-<rect x="525.6" y="645.0" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="647.5" width="8.9" height="27.94" class="bh"/>
-<rect x="525.6" y="737.06" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="739.56" width="8.9" height="27.94" class="bh"/>
-<rect x="802.1" y="700.55" width="55.8" height="13.9" class="zone"/><rect x="804.6" y="703.05" width="50.8" height="8.9" class="bh"/>
-<rect x="1015.6" y="645.0" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="647.5" width="8.9" height="27.94" class="bh"/>
-<rect x="1015.6" y="737.06" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="739.56" width="8.9" height="27.94" class="bh"/>
-<rect x="312.1" y="945.55" width="55.8" height="13.9" class="zone"/><rect x="314.6" y="948.05" width="50.8" height="8.9" class="bh"/>
-<rect x="525.6" y="890.0" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="892.5" width="8.9" height="27.94" class="bh"/>
-<rect x="525.6" y="982.06" width="13.9" height="32.94" class="zone"/><rect x="528.1" y="984.56" width="8.9" height="27.94" class="bh"/>
-<rect x="802.1" y="945.55" width="55.8" height="13.9" class="zone"/><rect x="804.6" y="948.05" width="50.8" height="8.9" class="bh"/>
-<rect x="1015.6" y="890.0" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="892.5" width="8.9" height="27.94" class="bh"/>
-<rect x="1015.6" y="982.06" width="13.9" height="32.94" class="zone"/><rect x="1018.1" y="984.56" width="8.9" height="27.94" class="bh"/>
+<rect x="311.35" y="217.5" width="55.8" height="13.25" class="zone"/><rect x="313.85" y="220.0" width="50.8" height="8.25" class="bh"/>
+<rect x="524.75" y="155.0" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="157.5" width="8.25" height="27.94" class="bh"/>
+<rect x="524.75" y="246.31" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="248.81" width="8.25" height="27.94" class="bh"/>
+<rect x="799.85" y="217.5" width="55.8" height="13.25" class="zone"/><rect x="802.35" y="220.0" width="50.8" height="8.25" class="bh"/>
+<rect x="1013.25" y="155.0" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="157.5" width="8.25" height="27.94" class="bh"/>
+<rect x="1013.25" y="246.31" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="248.81" width="8.25" height="27.94" class="bh"/>
+<rect x="311.35" y="461.75" width="55.8" height="13.25" class="zone"/><rect x="313.85" y="464.25" width="50.8" height="8.25" class="bh"/>
+<rect x="524.75" y="399.25" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="401.75" width="8.25" height="27.94" class="bh"/>
+<rect x="524.75" y="490.56" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="493.06" width="8.25" height="27.94" class="bh"/>
+<rect x="799.85" y="461.75" width="55.8" height="13.25" class="zone"/><rect x="802.35" y="464.25" width="50.8" height="8.25" class="bh"/>
+<rect x="1013.25" y="399.25" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="401.75" width="8.25" height="27.94" class="bh"/>
+<rect x="1013.25" y="490.56" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="493.06" width="8.25" height="27.94" class="bh"/>
+<rect x="311.35" y="706.0" width="55.8" height="13.25" class="zone"/><rect x="313.85" y="708.5" width="50.8" height="8.25" class="bh"/>
+<rect x="524.75" y="643.5" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="646.0" width="8.25" height="27.94" class="bh"/>
+<rect x="524.75" y="734.81" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="737.31" width="8.25" height="27.94" class="bh"/>
+<rect x="799.85" y="706.0" width="55.8" height="13.25" class="zone"/><rect x="802.35" y="708.5" width="50.8" height="8.25" class="bh"/>
+<rect x="1013.25" y="643.5" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="646.0" width="8.25" height="27.94" class="bh"/>
+<rect x="1013.25" y="734.81" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="737.31" width="8.25" height="27.94" class="bh"/>
+<rect x="311.35" y="950.25" width="55.8" height="13.25" class="zone"/><rect x="313.85" y="952.75" width="50.8" height="8.25" class="bh"/>
+<rect x="524.75" y="887.75" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="890.25" width="8.25" height="27.94" class="bh"/>
+<rect x="524.75" y="979.06" width="13.25" height="32.94" class="zone"/><rect x="527.25" y="981.56" width="8.25" height="27.94" class="bh"/>
+<rect x="799.85" y="950.25" width="55.8" height="13.25" class="zone"/><rect x="802.35" y="952.75" width="50.8" height="8.25" class="bh"/>
+<rect x="1013.25" y="887.75" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="890.25" width="8.25" height="27.94" class="bh"/>
+<rect x="1013.25" y="979.06" width="13.25" height="32.94" class="zone"/><rect x="1015.75" y="981.56" width="8.25" height="27.94" class="bh"/>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Frame" id="l_frame">
 
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Maatvoering" id="l_maten">
-<line x1="95.0" y1="94.0" x2="95.0" y2="79.0" class="ext"/><line x1="118.9" y1="94.0" x2="118.9" y2="79.0" class="ext"/><line x1="95.0" y1="81.0" x2="118.9" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="106.95" y="79.0" class="t" style="font-size:5px" text-anchor="middle">23,9</text>
-<line x1="118.9" y1="94.0" x2="118.9" y2="79.0" class="ext"/><line x1="195.15" y1="94.0" x2="195.15" y2="79.0" class="ext"/><line x1="118.9" y1="81.0" x2="195.15" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="157.025" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
-<line x1="195.15" y1="94.0" x2="195.15" y2="79.0" class="ext"/><line x1="286.65" y1="94.0" x2="286.65" y2="79.0" class="ext"/><line x1="195.15" y1="81.0" x2="286.65" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="240.89999999999998" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
-<line x1="286.65" y1="94.0" x2="286.65" y2="79.0" class="ext"/><line x1="393.35" y1="94.0" x2="393.35" y2="79.0" class="ext"/><line x1="286.65" y1="81.0" x2="393.35" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="340.0" y="79.0" class="t" style="font-size:5px" text-anchor="middle">106,7</text>
-<line x1="393.35" y1="94.0" x2="393.35" y2="79.0" class="ext"/><line x1="484.85" y1="94.0" x2="484.85" y2="79.0" class="ext"/><line x1="393.35" y1="81.0" x2="484.85" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="439.1" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
-<line x1="484.85" y1="94.0" x2="484.85" y2="79.0" class="ext"/><line x1="561.1" y1="94.0" x2="561.1" y2="79.0" class="ext"/><line x1="484.85" y1="81.0" x2="561.1" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="522.975" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
-<line x1="561.1" y1="94.0" x2="561.1" y2="79.0" class="ext"/><line x1="608.9" y1="94.0" x2="608.9" y2="79.0" class="ext"/><line x1="561.1" y1="81.0" x2="608.9" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="585.0" y="79.0" class="t" style="font-size:5px" text-anchor="middle">47,8</text>
-<line x1="608.9" y1="94.0" x2="608.9" y2="79.0" class="ext"/><line x1="685.15" y1="94.0" x2="685.15" y2="79.0" class="ext"/><line x1="608.9" y1="81.0" x2="685.15" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="647.025" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
-<line x1="685.15" y1="94.0" x2="685.15" y2="79.0" class="ext"/><line x1="776.65" y1="94.0" x2="776.65" y2="79.0" class="ext"/><line x1="685.15" y1="81.0" x2="776.65" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="730.9" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
-<line x1="776.65" y1="94.0" x2="776.65" y2="79.0" class="ext"/><line x1="883.35" y1="94.0" x2="883.35" y2="79.0" class="ext"/><line x1="776.65" y1="81.0" x2="883.35" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="830.0" y="79.0" class="t" style="font-size:5px" text-anchor="middle">106,7</text>
-<line x1="883.35" y1="94.0" x2="883.35" y2="79.0" class="ext"/><line x1="974.85" y1="94.0" x2="974.85" y2="79.0" class="ext"/><line x1="883.35" y1="81.0" x2="974.85" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="929.1" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
-<line x1="974.85" y1="94.0" x2="974.85" y2="79.0" class="ext"/><line x1="1051.1" y1="94.0" x2="1051.1" y2="79.0" class="ext"/><line x1="974.85" y1="81.0" x2="1051.1" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="1012.9749999999999" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
-<line x1="1051.1" y1="94.0" x2="1051.1" y2="79.0" class="ext"/><line x1="1075.0" y1="94.0" x2="1075.0" y2="79.0" class="ext"/><line x1="1051.1" y1="81.0" x2="1075.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="1063.05" y="79.0" class="t" style="font-size:5px" text-anchor="middle">23,9</text>
-<line x1="95.0" y1="94.0" x2="95.0" y2="61.0" class="ext"/><line x1="585.0" y1="94.0" x2="585.0" y2="61.0" class="ext"/><line x1="95.0" y1="63.0" x2="585.0" y2="63.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="340.0" y="61.0" class="t" style="font-size:6.0px" text-anchor="middle">490</text>
-<line x1="585.0" y1="94.0" x2="585.0" y2="61.0" class="ext"/><line x1="1075.0" y1="94.0" x2="1075.0" y2="61.0" class="ext"/><line x1="585.0" y1="63.0" x2="1075.0" y2="63.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="830.0" y="61.0" class="t" style="font-size:6.0px" text-anchor="middle">490</text>
-<line x1="95.0" y1="94.0" x2="95.0" y2="43.0" class="ext"/><line x1="1075.0" y1="94.0" x2="1075.0" y2="43.0" class="ext"/><line x1="95.0" y1="45.0" x2="1075.0" y2="45.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="585.0" y="43.0" class="t" style="font-size:6.0px" text-anchor="middle">980</text>
-<line x1="94.0" y1="95.0" x2="79.0" y2="95.0" class="ext"/><line x1="94.0" y1="117.75" x2="79.0" y2="117.75" class="ext"/><line x1="81.0" y1="95.0" x2="81.0" y2="117.75" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="106.375" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 106.375)">22,75</text>
-<line x1="94.0" y1="117.75" x2="79.0" y2="117.75" class="ext"/><line x1="94.0" y1="317.25" x2="79.0" y2="317.25" class="ext"/><line x1="81.0" y1="117.75" x2="81.0" y2="317.25" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="217.5" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 217.5)">199,5</text>
-<line x1="94.0" y1="317.25" x2="79.0" y2="317.25" class="ext"/><line x1="94.0" y1="362.75" x2="79.0" y2="362.75" class="ext"/><line x1="81.0" y1="317.25" x2="81.0" y2="362.75" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="340.0" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 340.0)">45,5</text>
-<line x1="94.0" y1="362.75" x2="79.0" y2="362.75" class="ext"/><line x1="94.0" y1="562.25" x2="79.0" y2="562.25" class="ext"/><line x1="81.0" y1="362.75" x2="81.0" y2="562.25" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="462.5" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 462.5)">199,5</text>
-<line x1="94.0" y1="562.25" x2="79.0" y2="562.25" class="ext"/><line x1="94.0" y1="607.75" x2="79.0" y2="607.75" class="ext"/><line x1="81.0" y1="562.25" x2="81.0" y2="607.75" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="585.0" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 585.0)">45,5</text>
-<line x1="94.0" y1="607.75" x2="79.0" y2="607.75" class="ext"/><line x1="94.0" y1="807.25" x2="79.0" y2="807.25" class="ext"/><line x1="81.0" y1="607.75" x2="81.0" y2="807.25" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="707.5" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 707.5)">199,5</text>
-<line x1="94.0" y1="807.25" x2="79.0" y2="807.25" class="ext"/><line x1="94.0" y1="852.75" x2="79.0" y2="852.75" class="ext"/><line x1="81.0" y1="807.25" x2="81.0" y2="852.75" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="830.0" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 830.0)">45,5</text>
-<line x1="94.0" y1="852.75" x2="79.0" y2="852.75" class="ext"/><line x1="94.0" y1="1052.25" x2="79.0" y2="1052.25" class="ext"/><line x1="81.0" y1="852.75" x2="81.0" y2="1052.25" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="952.5" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 952.5)">199,5</text>
-<line x1="94.0" y1="1052.25" x2="79.0" y2="1052.25" class="ext"/><line x1="94.0" y1="1075.0" x2="79.0" y2="1075.0" class="ext"/><line x1="81.0" y1="1052.25" x2="81.0" y2="1075.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="1063.625" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 1063.625)">22,75</text>
-<line x1="94.0" y1="95.0" x2="61.0" y2="95.0" class="ext"/><line x1="94.0" y1="340.0" x2="61.0" y2="340.0" class="ext"/><line x1="63.0" y1="95.0" x2="63.0" y2="340.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="217.5" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 217.5)">245</text>
-<line x1="94.0" y1="340.0" x2="61.0" y2="340.0" class="ext"/><line x1="94.0" y1="585.0" x2="61.0" y2="585.0" class="ext"/><line x1="63.0" y1="340.0" x2="63.0" y2="585.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="462.5" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 462.5)">245</text>
-<line x1="94.0" y1="585.0" x2="61.0" y2="585.0" class="ext"/><line x1="94.0" y1="830.0" x2="61.0" y2="830.0" class="ext"/><line x1="63.0" y1="585.0" x2="63.0" y2="830.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="707.5" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 707.5)">245</text>
-<line x1="94.0" y1="830.0" x2="61.0" y2="830.0" class="ext"/><line x1="94.0" y1="1075.0" x2="61.0" y2="1075.0" class="ext"/><line x1="63.0" y1="830.0" x2="63.0" y2="1075.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="952.5" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 952.5)">245</text>
-<line x1="94.0" y1="95.0" x2="43.0" y2="95.0" class="ext"/><line x1="94.0" y1="1075.0" x2="43.0" y2="1075.0" class="ext"/><line x1="45.0" y1="95.0" x2="45.0" y2="1075.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="43.0" y="585.0" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 43.0 585.0)">980</text>
+<line x1="95.0" y1="94.0" x2="95.0" y2="79.0" class="ext"/><line x1="118.25" y1="94.0" x2="118.25" y2="79.0" class="ext"/><line x1="95.0" y1="81.0" x2="118.25" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="106.625" y="79.0" class="t" style="font-size:5px" text-anchor="middle">23,25</text>
+<line x1="118.25" y1="94.0" x2="118.25" y2="79.0" class="ext"/><line x1="194.5" y1="94.0" x2="194.5" y2="79.0" class="ext"/><line x1="118.25" y1="81.0" x2="194.5" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="156.375" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
+<line x1="194.5" y1="94.0" x2="194.5" y2="79.0" class="ext"/><line x1="286.0" y1="94.0" x2="286.0" y2="79.0" class="ext"/><line x1="194.5" y1="81.0" x2="286.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="240.25" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
+<line x1="286.0" y1="94.0" x2="286.0" y2="79.0" class="ext"/><line x1="392.5" y1="94.0" x2="392.5" y2="79.0" class="ext"/><line x1="286.0" y1="81.0" x2="392.5" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="339.25" y="79.0" class="t" style="font-size:5px" text-anchor="middle">106,5</text>
+<line x1="392.5" y1="94.0" x2="392.5" y2="79.0" class="ext"/><line x1="484.0" y1="94.0" x2="484.0" y2="79.0" class="ext"/><line x1="392.5" y1="81.0" x2="484.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="438.25" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
+<line x1="484.0" y1="94.0" x2="484.0" y2="79.0" class="ext"/><line x1="560.25" y1="94.0" x2="560.25" y2="79.0" class="ext"/><line x1="484.0" y1="81.0" x2="560.25" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="522.125" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
+<line x1="560.25" y1="94.0" x2="560.25" y2="79.0" class="ext"/><line x1="606.75" y1="94.0" x2="606.75" y2="79.0" class="ext"/><line x1="560.25" y1="81.0" x2="606.75" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="583.5" y="79.0" class="t" style="font-size:5px" text-anchor="middle">46,5</text>
+<line x1="606.75" y1="94.0" x2="606.75" y2="79.0" class="ext"/><line x1="683.0" y1="94.0" x2="683.0" y2="79.0" class="ext"/><line x1="606.75" y1="81.0" x2="683.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="644.875" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
+<line x1="683.0" y1="94.0" x2="683.0" y2="79.0" class="ext"/><line x1="774.5" y1="94.0" x2="774.5" y2="79.0" class="ext"/><line x1="683.0" y1="81.0" x2="774.5" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="728.75" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
+<line x1="774.5" y1="94.0" x2="774.5" y2="79.0" class="ext"/><line x1="881.0" y1="94.0" x2="881.0" y2="79.0" class="ext"/><line x1="774.5" y1="81.0" x2="881.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="827.75" y="79.0" class="t" style="font-size:5px" text-anchor="middle">106,5</text>
+<line x1="881.0" y1="94.0" x2="881.0" y2="79.0" class="ext"/><line x1="972.5" y1="94.0" x2="972.5" y2="79.0" class="ext"/><line x1="881.0" y1="81.0" x2="972.5" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="926.75" y="79.0" class="t" style="font-size:5px" text-anchor="middle">91,5</text>
+<line x1="972.5" y1="94.0" x2="972.5" y2="79.0" class="ext"/><line x1="1048.75" y1="94.0" x2="1048.75" y2="79.0" class="ext"/><line x1="972.5" y1="81.0" x2="1048.75" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="1010.625" y="79.0" class="t" style="font-size:5px" text-anchor="middle">76,25</text>
+<line x1="1048.75" y1="94.0" x2="1048.75" y2="79.0" class="ext"/><line x1="1072.0" y1="94.0" x2="1072.0" y2="79.0" class="ext"/><line x1="1048.75" y1="81.0" x2="1072.0" y2="81.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="1060.375" y="79.0" class="t" style="font-size:5px" text-anchor="middle">23,25</text>
+<line x1="95.0" y1="94.0" x2="95.0" y2="61.0" class="ext"/><line x1="583.5" y1="94.0" x2="583.5" y2="61.0" class="ext"/><line x1="95.0" y1="63.0" x2="583.5" y2="63.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="339.25" y="61.0" class="t" style="font-size:6.0px" text-anchor="middle">488,5</text>
+<line x1="583.5" y1="94.0" x2="583.5" y2="61.0" class="ext"/><line x1="1072.0" y1="94.0" x2="1072.0" y2="61.0" class="ext"/><line x1="583.5" y1="63.0" x2="1072.0" y2="63.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="827.75" y="61.0" class="t" style="font-size:6.0px" text-anchor="middle">488,5</text>
+<line x1="95.0" y1="94.0" x2="95.0" y2="43.0" class="ext"/><line x1="1072.0" y1="94.0" x2="1072.0" y2="43.0" class="ext"/><line x1="95.0" y1="45.0" x2="1072.0" y2="45.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="583.5" y="43.0" class="t" style="font-size:6.0px" text-anchor="middle">977</text>
+<line x1="94.0" y1="95.0" x2="79.0" y2="95.0" class="ext"/><line x1="94.0" y1="118.125" x2="79.0" y2="118.125" class="ext"/><line x1="81.0" y1="95.0" x2="81.0" y2="118.125" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="106.5625" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 106.5625)">23,12</text>
+<line x1="94.0" y1="118.125" x2="79.0" y2="118.125" class="ext"/><line x1="94.0" y1="316.125" x2="79.0" y2="316.125" class="ext"/><line x1="81.0" y1="118.125" x2="81.0" y2="316.125" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="217.125" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 217.125)">198</text>
+<line x1="94.0" y1="316.125" x2="79.0" y2="316.125" class="ext"/><line x1="94.0" y1="362.375" x2="79.0" y2="362.375" class="ext"/><line x1="81.0" y1="316.125" x2="81.0" y2="362.375" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="339.25" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 339.25)">46,25</text>
+<line x1="94.0" y1="362.375" x2="79.0" y2="362.375" class="ext"/><line x1="94.0" y1="560.375" x2="79.0" y2="560.375" class="ext"/><line x1="81.0" y1="362.375" x2="81.0" y2="560.375" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="461.375" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 461.375)">198</text>
+<line x1="94.0" y1="560.375" x2="79.0" y2="560.375" class="ext"/><line x1="94.0" y1="606.625" x2="79.0" y2="606.625" class="ext"/><line x1="81.0" y1="560.375" x2="81.0" y2="606.625" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="583.5" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 583.5)">46,25</text>
+<line x1="94.0" y1="606.625" x2="79.0" y2="606.625" class="ext"/><line x1="94.0" y1="804.625" x2="79.0" y2="804.625" class="ext"/><line x1="81.0" y1="606.625" x2="81.0" y2="804.625" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="705.625" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 705.625)">198</text>
+<line x1="94.0" y1="804.625" x2="79.0" y2="804.625" class="ext"/><line x1="94.0" y1="850.875" x2="79.0" y2="850.875" class="ext"/><line x1="81.0" y1="804.625" x2="81.0" y2="850.875" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="827.75" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 827.75)">46,25</text>
+<line x1="94.0" y1="850.875" x2="79.0" y2="850.875" class="ext"/><line x1="94.0" y1="1048.875" x2="79.0" y2="1048.875" class="ext"/><line x1="81.0" y1="850.875" x2="81.0" y2="1048.875" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="949.875" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 949.875)">198</text>
+<line x1="94.0" y1="1048.875" x2="79.0" y2="1048.875" class="ext"/><line x1="94.0" y1="1072.0" x2="79.0" y2="1072.0" class="ext"/><line x1="81.0" y1="1048.875" x2="81.0" y2="1072.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="79.0" y="1060.4375" class="t" style="font-size:5px" text-anchor="middle" transform="rotate(-90 79.0 1060.4375)">23,12</text>
+<line x1="94.0" y1="95.0" x2="61.0" y2="95.0" class="ext"/><line x1="94.0" y1="339.25" x2="61.0" y2="339.25" class="ext"/><line x1="63.0" y1="95.0" x2="63.0" y2="339.25" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="217.125" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 217.125)">244,25</text>
+<line x1="94.0" y1="339.25" x2="61.0" y2="339.25" class="ext"/><line x1="94.0" y1="583.5" x2="61.0" y2="583.5" class="ext"/><line x1="63.0" y1="339.25" x2="63.0" y2="583.5" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="461.375" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 461.375)">244,25</text>
+<line x1="94.0" y1="583.5" x2="61.0" y2="583.5" class="ext"/><line x1="94.0" y1="827.75" x2="61.0" y2="827.75" class="ext"/><line x1="63.0" y1="583.5" x2="63.0" y2="827.75" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="705.625" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 705.625)">244,25</text>
+<line x1="94.0" y1="827.75" x2="61.0" y2="827.75" class="ext"/><line x1="94.0" y1="1072.0" x2="61.0" y2="1072.0" class="ext"/><line x1="63.0" y1="827.75" x2="63.0" y2="1072.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="61.0" y="949.875" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 61.0 949.875)">244,25</text>
+<line x1="94.0" y1="95.0" x2="43.0" y2="95.0" class="ext"/><line x1="94.0" y1="1072.0" x2="43.0" y2="1072.0" class="ext"/><line x1="45.0" y1="95.0" x2="45.0" y2="1072.0" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="43.0" y="583.5" class="t" style="font-size:6.0px" text-anchor="middle" transform="rotate(-90 43.0 583.5)">977</text>
 </g>
 <g inkscape:groupmode="layer" inkscape:label="Titel en notities" id="l_titel">
-<text x="95.0" y="1095.0" class="tb">RASTER FLIPDOT-PANELEN — 2 × 4 panelen, strak tegen elkaar — maten in mm, schaal 1:1</text>
-<text x="95.0" y="1105.0" class="t">Totaal 980 × 980. Per paneel 490 × 245, 12 montagebussen Ø9,5 / M4, 3 box headers (2×17 midden, 2×8 rechts).</text>
-<text x="95.0" y="1115.0" class="t">Maatketens boven en links: hart-hart van alle montagebussen. Over de naad: 47,8 horizontaal, 45,5 verticaal.</text>
-<text x="95.0" y="1125.0" class="t">96 montagegaten in totaal. Detailmaten per paneel: zie panel.svg.</text>
+<text x="95.0" y="1092.0" class="tb">RASTER FLIPDOT-PANELEN — 2 × 4 panelen, strak tegen elkaar — maten in mm, schaal 1:1</text>
+<text x="95.0" y="1102.0" class="t">Totaal 977 × 977. Per paneel 488,5 × 244,25, 12 montagebussen Ø9,5 / M4, 3 box headers (2×17 midden, 2×8 rechts).</text>
+<text x="95.0" y="1112.0" class="t">Maatketens boven en links: hart-hart van alle montagebussen. Over de naad: 46,5 horizontaal, 46,25 verticaal.</text>
+<text x="95.0" y="1122.0" class="t">96 montagegaten in totaal. Detailmaten per paneel: zie panel.svg.</text>
 </g>
 </svg>

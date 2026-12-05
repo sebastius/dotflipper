@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """Genereert montagetekening flipdot-paneel als Inkscape-SVG (eenheden: mm)."""
 
-W, H = 490.0, 245.0          # paneel
+W, H = 488.5, 244.25        # paneel (nagemeten)
 D = 9.5                      # diameter montagebus
 R = D / 2
 M4 = 4.0                     # schroefgat M4
-EDGE_V = 18.0                # boven/onder tot rand bus
-OUT = [85.75, 101, 116.2, 101, 85.75]   # buitenmaat per buspaar
-CC = [o - D for o in OUT]               # hart-hart
-SPAN = sum(CC)
+OUT_X = 451.5                # buitenmaat bus 1 - bus 6 (gemeten)
+OUT_Y = 207.5                # buitenmaat bovenste - onderste busrij (gemeten)
+PAIR = [76.25, 91.5]         # hart-hart buitenste paren (buitenmaat 85,75 en 101 gemeten)
+SPAN = OUT_X - D
+CC = PAIR + [SPAN - 2 * sum(PAIR)] + PAIR[::-1]   # middelste paar sluit de totaalmaat
+OUT = [c + D for c in CC]               # buitenmaat per buspaar
 X0 = (W - SPAN) / 2                     # gatenpatroon gecentreerd
 xs = [X0]
 for c in CC:
     xs.append(xs[-1] + c)
-ys = [EDGE_V + R, H - EDGE_V - R]
+Y0 = (H - (OUT_Y - D)) / 2
+ys = [Y0, H - Y0]
+EDGE_V = Y0 - R              # boven/onder tot rand bus
 
 OX, OY = 45.0, 70.0          # paneel-oorsprong op het blad
 PW, PH = 590.0, 405.0        # blad
@@ -109,7 +113,7 @@ dims.append(f'<path d="M {c1x+3.5} {c1y+3.5} L {c1x+22} {c1y+22} L {c1x+60} {c1y
 PITCH = 2.54
 def bh_len(cols):            # lengte standaard box header
     return cols * PITCH + 7.62
-BH_W = 8.9                   # breedte box header
+BH_W = 8.25                  # breedte box header (gemeten)
 MARGIN = 2.5                 # extra ruimte rondom
 conn = []
 def header(x, y, w, h, label, lx, ly, anchor="start"):
@@ -121,7 +125,8 @@ def header(x, y, w, h, label, lx, ly, anchor="start"):
 
 # 2x17 horizontaal, gecentreerd
 L17 = bh_len(17)
-hx, hy = (W - L17) / 2, (H - BH_W) / 2
+HDR_TOP, HDR_BOT = 125.0, 111.0    # 2x17: bovenkant/onderkant paneel tot rand header
+hx, hy = (W - L17) / 2, HDR_TOP
 header(hx, hy, L17, BH_W, f"box header 2×17 ({n(L17)} × {n(BH_W)})", W / 2, hy - MARGIN - 2.5, "middle")
 # 2x8 verticaal, boven elkaar
 L8 = bh_len(8)
@@ -137,15 +142,17 @@ dims.append(vdim(OY, OY + VT, OX + VX - 14, OX + VX - 1, n(VT)))
 dims.append(vdim(OY + H - VT, OY + H, OX + VX - 14, OX + VX - 1, n(VT)))
 dims.append(vdim(OY + VT + L8, OY + H - VT - L8, OX + VX + BH_W + 8, OX + VX + BH_W + 1, n(H - 2 * VT - 2 * L8)))
 
+dims.append(vdim(OY, OY + hy, OX + hx + L17 + 14, OX + hx + L17 + 1, n(HDR_TOP)))
+dims.append(vdim(OY + hy + BH_W, OY + H, OX + hx + L17 + 14, OX + hx + L17 + 1, n(H - hy - BH_W)))
+
 # --- Titelblok / notities
 tb_y = OY + H + 50
 note = [
     "MONTAGETEKENING FLIPDOT-PANEEL — maten in mm, schaal 1:1",
-    f"Paneel {n(W)} × {n(H)}. Bussen Ø{n(D)} met M4; rijen op {n(ys[0])} van boven/onderkant (18 tot rand bus).",
+    f"Paneel {n(W)} × {n(H)}. Bussen Ø{n(D)} met M4; rijen op {n(ys[0])} van boven/onderkant ({n(EDGE_V)} tot rand bus).",
     f"Hart-hart bussen: {' – '.join(n(c) for c in CC)} (= buitenmaat − {n(D)}).",
-    f"LET OP: opgegeven buitenmaten geven {n(SPAN + D)} buitenom bus 1–6; met 18 links én rechts zou het paneel {n(SPAN + D + 36)} breed zijn.",
     f"Connectoren: zwarte rechthoek = box header (lengte = pennen/2 × 2,54 + 7,62), oranje = vrijloop +{n(MARGIN)} rondom. Maten naar rand box header.",
-    f"Bij {n(W)} breed is het patroon hier gecentreerd: {n(X0 - R)} van linker/rechterkant tot rand bus. Paneelbreedte nameten!",
+    f"Nagemeten: buitenmaat bus 1–6 = {n(OUT_X)}, buitenmaat busrijen = {n(OUT_Y)}, box header 2×17 op {n(HDR_TOP)} van boven / {n(HDR_BOT)} van onder.",
 ]
 notes = "\n".join(f'<text x="{OX}" y="{tb_y + i*6.5}" class="{"tb" if i == 0 else "t"}">{s}</text>'
                   for i, s in enumerate(note))

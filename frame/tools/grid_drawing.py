@@ -2,21 +2,24 @@
 """Raster van flipdot-panelen (2 kolommen x 4 rijen), Inkscape-SVG in mm."""
 
 COLS, ROWS = 2, 4
-W, H = 490.0, 245.0
+W, H = 488.5, 244.25
 D, R, M4 = 9.5, 4.75, 4.0
-OUT = [85.75, 101, 116.2, 101, 85.75]
-CC = [o - D for o in OUT]
-X0 = (W - sum(CC)) / 2
+OUT_X, OUT_Y = 451.5, 207.5          # buitenmaat bussen horizontaal / verticaal
+PAIR = [76.25, 91.5]
+SPAN = OUT_X - D
+CC = PAIR + [SPAN - 2 * sum(PAIR)] + PAIR[::-1]
+X0 = (W - SPAN) / 2
 xs = [X0]
 for c in CC:
     xs.append(xs[-1] + c)
-ys = [18 + R, H - 18 - R]
+Y0 = (H - (OUT_Y - D)) / 2
+ys = [Y0, H - Y0]
 
-PITCH, BH_W, MARGIN = 2.54, 8.9, 2.5
+PITCH, BH_W, MARGIN = 2.54, 8.25, 2.5
 bh = lambda cols: cols * PITCH + 7.62
 L17, L8 = bh(17), bh(8)
 VR, VT = 48.0, 62.5
-headers = [((W - L17) / 2, (H - BH_W) / 2, L17, BH_W),
+headers = [((W - L17) / 2, 125.0, L17, BH_W),            # 2x17: 125 van boven, 111 van onder
            (W - VR - BH_W, VT, BH_W, L8),
            (W - VR - BH_W, H - VT - L8, BH_W, L8)]
 
@@ -133,12 +136,12 @@ if FRAME:
     notes[0] = notes[0].replace("RASTER", "FRAME + RASTER")
     notes += [
         "ACHTERAANZICHT (kant met bussen en connectoren).",
-        "Laag 1 (tegen panelen, liggend): 2× 18×44 rand-regels en 3× 18×69 naad-regels, alle 944 lang (980 − 2×18).",
-        "Laag 2 (achter laag 1, staand): 4× 18×44 staanders, 944 lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.",
-        "Boven- en onderlat: 18×18, 944 lang, in laag 2 op de rand-regel; staanders stoten ertegen. Lijm + 3,5×30 in de regel, 4×50 in elke staander en randlat.",
-        "Randlatten links en rechts: 18 breed × 36 diep (2× 18×18 verlijmd), 980 lang, tegen de kopse kanten van de regels; lijm + 2× 4×50 per regel, voorboren.",
+        f"Laag 1 (tegen panelen, liggend): 2× 18×44 rand-regels en 3× 18×69 naad-regels, alle {n(TW-36)} lang ({n(TW)} − 2×18).",
+        f"Laag 2 (achter laag 1, staand): 4× 18×44 staanders, {n(TH-36)} lang, op 145 en 344 vanaf linkerkant van elke paneelkolom. Kruisingen lijmen + 2 schroeven.",
+        f"Boven- en onderlat: 18×18, {n(TW-36)} lang, in laag 2 op de rand-regel; staanders stoten ertegen. Lijm + 3,5×30 in de regel, 4×50 in elke staander en randlat.",
+        f"Randlatten links en rechts: 18 breed × 36 diep (2× 18×18 verlijmd), {n(TH)} lang, tegen de kopse kanten van de regels; lijm + 2× 4×50 per regel, voorboren.",
         "Bouten: per paneel per rij bus 1, 3, 4, 6 — behalve aan de buitenranden: daar bus 2 i.p.v. 1 (links) en 5 i.p.v. 6 (rechts). Open rondje = niet gebruiken.",
-        "Bovenste en onderste busrij (wit rondje): VERZONKEN M4-bout zonder sluitring, kop verzonken in de regel; de boven-/onderlat zit 4,75 mm van het boutmidden.",
+        f"Bovenste en onderste busrij (wit rondje): VERZONKEN M4-bout zonder sluitring, kop verzonken in de regel; de boven-/onderlat zit {n(ys[0]-18)} mm van het boutmidden.",
         "Bevestiging paneel: M4 bout door de regel (voorboren 4,5) in de bus, met sluitring. Lengte = 18 + insteekdiepte bus (meten!).",
     ]
 notes_svg = "\n".join(f'<text x="{OX}" y="{ny + i*10}" class="{"tb" if i == 0 else "t"}">{s}</text>'
