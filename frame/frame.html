@@ -66,7 +66,7 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin:0 0 10px;max-width:75ch}
 <header class="band" style="padding-bottom:0">
 <div class="wrap">
 <h1>Latten frame voor 8 flipdot-panelen</h1>
-<p class="lead">980 × 980 mm, 2 kolommen × 4 rijen panelen van 490 × 245. Twee lagen geschaafd vuren met een dichte rand rondom. Alle connectoren blijven vrij.</p>
+<p class="lead">977 × 977 mm, 2 kolommen × 4 rijen panelen van 488,5 × 244,25. Twee lagen geschaafd vuren met een dichte rand rondom. Alle connectoren blijven vrij.</p>
 <nav class="nav"><a href="#model">3D-model</a><a href="#zaagplan">Zaagplan</a><a href="#materiaal">Materiaallijst</a><a href="#montage">Montagevolgorde</a></nav>
 
 <section id="model" class="viewer">
@@ -123,13 +123,13 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin:0 0 10px;max-width:75ch}
 <ol class="steps">
 <li><b>Randlatten lijmen.</b> Lijm per kant twee stukken 18×18 op elkaar tot 18 × 36. Zet ze vast met 4 schroeven 3,5×30 en laat de lijm drogen.</li>
 <li><b>Mal maken.</b> Print de raster-tekening op 1:1 of leg een paneel op een regel. Teken de busgaten af en boor één regel als mal: Ø4,5 mm. Boor alle andere regels met die mal.</li>
-<li><b>Gaten per regel.</b> Per paneel per rij bus 1, 3, 4 en 6. Aan de buitenranden bus 2 in plaats van 1 (links) en bus 5 in plaats van 6 (rechts), omdat bus 1 en 6 te dicht bij het ingekorte uiteinde zitten. In de bovenste en onderste regel: verzink de gaten aan de achterkant, zodat de verzonken boutkop vlak ligt. De boven- en onderlat komt namelijk op 4,75 mm van het boutmidden.</li>
-<li><b>Rooster op een vlakke vloer.</b> Leg de 5 regels neer met de gezaagde kanten precies op lijn. Leg de boven- en onderlat (18×18) op de bovenste en onderste regel, gelijk met de buitenkant, en de staanders daartussen op 145, 344, 635 en 834 mm vanaf de linkerkant. Meet de diagonalen: die moeten gelijk zijn.</li>
+<li><b>Gaten per regel.</b> Per paneel per rij bus 1, 3, 4 en 6. Aan de buitenranden bus 2 in plaats van 1 (links) en bus 5 in plaats van 6 (rechts), omdat bus 1 en 6 te dicht bij het ingekorte uiteinde zitten. In de bovenste en onderste regel: verzink de gaten aan de achterkant, zodat de verzonken boutkop vlak ligt. De boven- en onderlat komt namelijk op 5,1 mm van het boutmidden.</li>
+<li><b>Rooster op een vlakke vloer.</b> Leg de 5 regels neer met de gezaagde kanten precies op lijn. Leg de boven- en onderlat (18×18) op de bovenste en onderste regel, gelijk met de buitenkant, en de staanders daartussen op 145, 344, 633,5 en 832,5 mm vanaf de linkerkant. Meet de diagonalen: die moeten gelijk zijn.</li>
 <li><b>Kruisingen vastzetten.</b> Per kruising houtlijm en 2 schroeven 3,5×30, vanaf de achterkant door de staander. Boor voor met 2,5 mm. Hou de schroeven minstens 15 mm van de busgaten. Boven- en onderlat: lijm en 6 schroeven 3,5×30 in de regel, plus per staander 1 schroef 4×50 door de lat in de kopse kant van de staander.</li>
 <li><b>Randlatten zetten.</b> Tegen de kopse kanten, met de lijmnaad naar achteren. Per regel lijm en 2 schroeven 4×50, horizontaal door de voorste helft van de randlat, en 1 door de achterste helft in de kop van de boven- of onderlat. Boor voor met 3 mm en verzink de kop.</li>
 <li><b>Panelen erop.</b> Leg het frame met de achterkant naar boven, of leg de panelen met het beeld naar beneden op een deken en het frame erop. Draai alle bouten eerst los aan en daarna pas vast, zodat de panelen strak tegen elkaar trekken.</li>
 </ol>
-<div class="warn"><b>Eerst meten:</b> de afstand tussen de twee busrijen (hier 199,5 hart-hart) en hoe diep de M4-draad in de bus gaat. Die bepalen de gaten in de regels en de boutlengte.</div>
+<div class="warn"><b>Nog meten:</b> hoe diep de M4-draad in de bus gaat. Die bepaalt de boutlengte (18 mm regel + draaddiepte). Panelen zijn nagemeten: 488,5 × 244,25, bussen buitenom 451,5 × 207,5.</div>
 </div>
 </section>
 
@@ -138,23 +138,23 @@ ol.steps{padding-left:1.3em;margin:0}ol.steps li{margin:0 0 10px;max-width:75ch}
 <script>
 {
 /* ---------- maten (mm) ---------- */
-const W=490,H=245,COLS=2,ROWS=4,TW=COLS*W,TH=ROWS*H,PT=40,T=18,EDGE=18;
-const BX=[23.9,100.15,191.65,298.35,389.85,466.1],BY=[22.75,222.25];
+const W=488.5,H=244.25,COLS=2,ROWS=4,TW=COLS*W,TH=ROWS*H,PT=40,T=18,EDGE=18;
+const BX=[23.25,99.5,191,297.5,389,465.25],BY=[23.125,221.125];
 const RAILS=[[0,44],[H-34.5,69],[2*H-34.5,69],[3*H-34.5,69],[TH-44,44]];
-const STILES=[145,344,635,834],SW=44,TB=18;
-const HDR=[[(W-50.8)/2,(H-8.9)/2,50.8,8.9],[W-48-8.9,62.5,8.9,27.94],[W-48-8.9,H-62.5-27.94,8.9,27.94]];
+const STILES=[145,344,W+145,W+344],SW=44,TB=18;
+const HDR=[[(W-50.8)/2,125,50.8,8.25],[W-48-8.25,62.5,8.25,27.94],[W-48-8.25,H-62.5-27.94,8.25,27.94]];
 
 /* ---------- zaagplan ---------- */
 const KERF=3,TRIM=10,LEN=2100;
 const laths=[
- {t:'18×44',c:'#d9b27c',p:[[944,'staander'],[944,'staander']]},
- {t:'18×44',c:'#d9b27c',p:[[944,'staander'],[944,'staander']]},
- {t:'18×44',c:'#d9b27c',p:[[944,'regel boven'],[944,'regel onder']]},
- {t:'18×69',c:'#e3c393',p:[[944,'naadregel'],[944,'naadregel']]},
- {t:'18×69',c:'#e3c393',p:[[944,'naadregel']]},
- {t:'18×18',c:'#b07b45',p:[[980,'randlat links'],[980,'randlat links']]},
- {t:'18×18',c:'#b07b45',p:[[980,'randlat rechts'],[980,'randlat rechts']]},
- {t:'18×18',c:'#b07b45',p:[[944,'bovenlat'],[944,'onderlat']]}];
+ {t:'18×44',c:'#d9b27c',p:[[941,'staander'],[941,'staander']]},
+ {t:'18×44',c:'#d9b27c',p:[[941,'staander'],[941,'staander']]},
+ {t:'18×44',c:'#d9b27c',p:[[941,'regel boven'],[941,'regel onder']]},
+ {t:'18×69',c:'#e3c393',p:[[941,'naadregel'],[941,'naadregel']]},
+ {t:'18×69',c:'#e3c393',p:[[941,'naadregel']]},
+ {t:'18×18',c:'#b07b45',p:[[977,'randlat links'],[977,'randlat links']]},
+ {t:'18×18',c:'#b07b45',p:[[977,'randlat rechts'],[977,'randlat rechts']]},
+ {t:'18×18',c:'#b07b45',p:[[941,'bovenlat'],[941,'onderlat']]}];
 document.getElementById('laths').innerHTML=laths.map((l,i)=>{
  let used=TRIM,segs=`<div class="seg trim" style="width:${TRIM/LEN*100}%"></div>`;
  l.p.forEach(([len,name])=>{used+=len+KERF;segs+=`<div class="seg" style="width:${len/LEN*100}%;background:${l.c}" title="${name}">${len} · ${name}</div>`});
@@ -164,9 +164,9 @@ document.getElementById('laths').innerHTML=laths.map((l,i)=>{
 
 /* ---------- materiaal ---------- */
 const wood=[
- ['Vuren geschaafd 18×44, 210 cm','3','6× 944','randregels boven/onder en staanders'],
- ['Vuren geschaafd 18×69, 210 cm','2','3× 944','naadregels (1 stuk reserve)'],
- ['Vuren geschaafd 18×18, 210 cm','3','4× 980 + 2× 944','randlatten links/rechts (per kant 2 verlijmd), boven- en onderlat']];
+ ['Vuren geschaafd 18×44, 210 cm','3','6× 941','randregels boven/onder en staanders'],
+ ['Vuren geschaafd 18×69, 210 cm','2','3× 941','naadregels (1 stuk reserve)'],
+ ['Vuren geschaafd 18×18, 210 cm','3','4× 977 + 2× 941','randlatten links/rechts (per kant 2 verlijmd), boven- en onderlat']];
 const hw=[
  ['Bout M4 × 25, cilinderkop','48','1 doos 50','paneel aan regel; lengte = 18 + draaddiepte bus'],
  ['Bout M4 × 25, verzonken kop','16','1 doos 25','bovenste en onderste busrij: geen ruimte voor een sluitring naast de boven-/onderlat'],

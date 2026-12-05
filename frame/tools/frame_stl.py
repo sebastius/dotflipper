@@ -3,11 +3,11 @@
 
 Axes: x to the right and y upwards, seen from the back; z away from the panels (z=0 = back of panels).
 """
-W, H, COLS, ROWS = 490.0, 245.0, 2, 4
+W, H, COLS, ROWS = 488.5, 244.25, 2, 4
 TW, TH = COLS * W, ROWS * H
 T, EDGE, SW = 18.0, 18.0, 44.0
 RAILS = [(0, 44), (H - 34.5, 69), (2 * H - 34.5, 69), (3 * H - 34.5, 69), (TH - 44, 44)]
-STILES = [145, 344, 635, 834]
+STILES = [c * W + x for c in range(COLS) for x in (145, 344)]
 
 boxes = []  # (x, y_top, z, w, h, d) in drawing coordinates (y measured from the top)
 for y, w in RAILS:
